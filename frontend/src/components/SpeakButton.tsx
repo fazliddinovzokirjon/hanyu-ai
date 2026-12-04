@@ -1,33 +1,79 @@
 import { useEffect, useState } from 'react';
 import { Icon } from './Icon';
 
+const VOICE_KEY = 'hanyu.voice';
+const VOICE_EVENT = 'hanyu-voice-change';
+
+/** The voice the learner picked (per device, localStorage); null = automatic. */
+export function preferredVoiceURI(): string | null {
+  try {
+    return window.localStorage.getItem(VOICE_KEY);
+  } catch {
+    return null;
+  }
+}
+
+export function setPreferredVoice(uri: string | null) {
+  try {
+    if (uri) window.localStorage.setItem(VOICE_KEY, uri);
+    else window.localStorage.removeItem(VOICE_KEY);
+  } catch {
+    /* storage blocked — the choice lasts for this page only */
+  }
+  window.dispatchEvent(new Event(VOICE_EVENT));
+}
+
 /**
- * Device Chinese voice (Web Speech API). This is the documented client-side TTS fallback;
- * no recorded audio is bundled yet. `undefined` while voices load, `null` when the device has none.
+ * All Chinese voices on this device (Web Speech API). `undefined` while voices load, `[]` when the
+ * device has none. No recorded audio is bundled; this is the documented client-side TTS.
  */
-export function useChineseVoice(): SpeechSynthesisVoice | null | undefined {
-  const [voice, setVoice] = useState<SpeechSynthesisVoice | null | undefined>(undefined);
+export function useChineseVoices(): SpeechSynthesisVoice[] | undefined {
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[] | undefined>(undefined);
 
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-      setVoice(null);
+      setVoices([]);
       return;
     }
+    const synth = window.speechSynthesis;
     const pick = () => {
-      const voices = window.speechSynthesis.getVoices();
-      if (voices.length === 0) return;
-      setVoice(voices.find((v) => /^zh[-_]CN/i.test(v.lang)) ?? voices.find((v) => /^zh/i.test(v.lang)) ?? null);
+      const all = synth.getVoices();
+      if (all.length === 0) return;
+      setVoices(all.filter((v) => /^zh/i.test(v.lang) || /^cmn/i.test(v.lang)));
     };
     pick();
-    window.speechSynthesis.addEventListener('voiceschanged', pick);
-    const fallback = setTimeout(() => setVoice((v) => (v === undefined ? null : v)), 1500);
+    synth.addEventListener('voiceschanged', pick);
+    const fallback = setTimeout(() => setVoices((v) => (v === undefined ? [] : v)), 1500);
     return () => {
-      window.speechSynthesis.removeEventListener('voiceschanged', pick);
+      synth.removeEventListener('voiceschanged', pick);
       clearTimeout(fallback);
     };
   }, []);
 
-  return voice;
+  return voices;
+}
+
+/** Mainland voice first (zh-CN), unless the learner chose another one. */
+export function chooseVoice(voices: SpeechSynthesisVoice[], preferred: string | null): SpeechSynthesisVoice | null {
+  return (
+    (preferred ? voices.find((v) => v.voiceURI === preferred) : undefined) ??
+    voices.find((v) => /^(zh|cmn)[-_](CN|Hans)/i.test(v.lang)) ??
+    voices[0] ??
+    null
+  );
+}
+
+/** The voice to read Chinese with. `undefined` while voices load, `null` when the device has none. */
+export function useChineseVoice(): SpeechSynthesisVoice | null | undefined {
+  const voices = useChineseVoices();
+  const [preferred, setPreferred] = useState<string | null>(() => (typeof window === 'undefined' ? null : preferredVoiceURI()));
+  useEffect(() => {
+    const onChange = () => setPreferred(preferredVoiceURI());
+    window.addEventListener(VOICE_EVENT, onChange);
+    return () => window.removeEventListener(VOICE_EVENT, onChange);
+  }, []);
+  if (voices === undefined) return undefined;
+  return chooseVoice(voices, preferred);
 }
 
 export function speak(voice: SpeechSynthesisVoice, text: string, rate = 1) {

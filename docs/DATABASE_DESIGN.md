@@ -89,7 +89,19 @@ by their natural key (`hanzi`, `pinyin_numeric`), so nothing is duplicated and V
 `local_date` is the learner's **learning day** in their profile time zone (day starts 04:00 local),
 recorded at the time of the activity. Every user-owned row cascades on account deletion.
 
-### 5. Speaking & listening attempts (Phase 5/7)
+### 5. Pronunciation reference data and tone drills (Phase 5 — `V7__pronunciation.sql`, `V8__seed_pinyin_chart.sql`, implemented)
+
+| Table | Key columns |
+|---|---|
+| `pinyin_syllables` | `syllable pk` (written form, `lü`, `ju`), `initial` (`''` = none), `final` (phonological, `ju` → `ü`) — 412 rows: CC-CEDICT inventory minus non-standard (`biang`, `bia`, `fiao`, `ging`) |
+| `pinyin_tone_examples` | pk `(syllable, tone 1–4)`, `pinyin`, `pinyin_numeric`, `hanzi`, `gloss_en`, `hsk2_level`, `hsk3_level`, `source_code`, `review_status` — 793 rows; only characters with **one** CC-CEDICT reading that are in the HSK lists |
+| `tone_pair_words` | `id uuid`, `hanzi`, `pinyin`, `pinyin_numeric`, `tone1 1–4`, `tone2 1–5` (5 = neutral), glosses, HSK levels; unique `(hanzi, pinyin_numeric)` — 120 words, 20 combinations, no 一/不 (their tone changes) |
+| `tone_drill_attempts` | `id`, `user_id fk cascade`, `drill_type` (`TONE_ID`, `MINIMAL_PAIR`, `TONE_PAIR`, `PINYIN_DICTATION`), `item`, `expected`, `chosen`, `correct`, `response_ms`, `item_id` (unique per user — one answer per sealed question), `local_date`, `created_at` |
+
+Reference rows are generated and immutable like the course seed. Drill questions are not stored until
+answered: the question lives in an encrypted token on the client (see SYSTEM_ARCHITECTURE §3.4).
+
+### 5b. Speaking & listening attempts (Phase 7)
 
 Lesson quizzes are implemented by `exercises` / `exercise_attempts` above (Phase 3).
 
@@ -124,7 +136,9 @@ Lesson quizzes are implemented by `exercises` / `exercise_attempts` above (Phase
 | `V4__seed_beginner_course.sql` | generated, verified beginner course (12 lessons) | 3 ✅ |
 | `V5__vocabulary_srs.sql` | categories, pinyin search, FSRS progress, reviews, sessions, daily activity (+ backfill) | 4 ✅ |
 | `V6__seed_vocabulary_categories.sql` | generated: category of every existing word | 4 ✅ |
-| … | speech attempts, AI, analytics | 5–9 |
+| `V7__pronunciation.sql` | pinyin syllables, tone examples, tone-pair words, tone-drill attempts | 5 ✅ |
+| `V8__seed_pinyin_chart.sql` | generated: 412 syllables, 793 tone examples, 120 tone-pair words | 5 ✅ |
+| … | speech attempts, AI, analytics | 6–9 |
 
 Seed migrations are immutable once released; corrections ship as new migrations
 (`V12__fix_vocab_pinyin_hao.sql`) to keep an audit trail of content changes.

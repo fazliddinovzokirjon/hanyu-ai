@@ -53,6 +53,21 @@ node content/tools/build.mjs --check   # CI: verify, fail if the seed is stale
 node --test content/tools/*.test.mjs   # verifier unit tests
 ```
 
+### Pinyin chart and tone trainer
+
+`content/tools/pronunciation.mjs` generates `V8__seed_pinyin_chart.sql` from the same CC-CEDICT and HSK
+extracts: the full syllable inventory, one example character per syllable + tone (only characters with a
+single dictionary reading, so the device voice says exactly that tone) and 120 two-syllable words covering
+all 20 tone combinations.
+
+```bash
+node content/tools/pronunciation.mjs          # verify + regenerate V8
+node content/tools/pronunciation.mjs --check  # CI: fail if V8 is stale
+```
+
+Tone drills send each question as an encrypted, user-bound token, so the answer is never in the
+response; see [System architecture §3.4](docs/SYSTEM_ARCHITECTURE.md#34-pinyin-chart--tone-trainer-phase-5).
+
 ### Spaced repetition
 
 Vocabulary reviews use **FSRS-6**, ported from py-fsrs 6.3.4 and checked against reference vectors
@@ -117,6 +132,10 @@ Secrets are only ever read from the environment; `.env` is git-ignored.
 | POST | `/api/v1/srs/sessions`, `/api/v1/srs/sessions/{id}/finish` | bearer | review sessions |
 | PUT | `/api/v1/srs/words/{id}/difficult` | bearer | mark/unmark a word as difficult |
 | GET | `/api/v1/srs/progress`, `/api/v1/srs/stats`, `/api/v1/srs/streak` | bearer | per-word state, true retention, forecast, history, streak |
+| GET | `/api/v1/pinyin/chart`, `/api/v1/pinyin/tone-pairs` | public | pinyin chart (initials × finals, verified example per tone), tone-pair word bank |
+| GET | `/api/v1/tones/drill?type=TONE_ID\|MINIMAL_PAIR\|TONE_PAIR\|PINYIN_DICTATION&count=` | bearer | listening questions (sealed tokens, no answers), weighted towards weak tones |
+| POST | `/api/v1/tones/answers` | bearer | grade one question (once per item); counts towards the streak |
+| GET | `/api/v1/tones/stats` | bearer | accuracy by tone/type/pair, confusion matrix, minimal-pair milestone |
 
 Errors use RFC 7807 with a stable `code` (e.g. `NOT_FOUND`, `INVALID_CREDENTIALS`,
 `EMAIL_TAKEN`, `RATE_LIMITED`) and `requestId`; the frontend maps codes to Uzbek messages.

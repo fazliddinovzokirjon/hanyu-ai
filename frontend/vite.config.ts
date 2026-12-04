@@ -47,7 +47,8 @@ export default defineConfig({
             urlPattern: ({ url }) =>
               url.pathname.startsWith('/api/v1/courses') ||
               url.pathname.startsWith('/api/v1/lessons/') ||
-              url.pathname.startsWith('/api/v1/vocabulary'),
+              url.pathname.startsWith('/api/v1/vocabulary') ||
+              url.pathname.startsWith('/api/v1/pinyin'),
             handler: 'NetworkFirst',
             options: {
               cacheName: 'hanyu-lessons-v1',

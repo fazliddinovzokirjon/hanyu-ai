@@ -6,6 +6,7 @@ import { uz } from '../../i18n/uz';
 import { isCached } from '../../lib/contentCache';
 import type { SrsQueue, VocabStats } from '../../lib/types';
 import { useAsync } from '../../lib/useAsync';
+import { PronunciationLinks } from '../pronunciation/PronunciationLinks';
 import { StreakCard } from './StreakCard';
 import { formatInterval, VOCAB_ALL, vocabApi } from './vocabApi';
 
@@ -23,6 +24,7 @@ export function VocabHubPage() {
           <ErrorState error={state.error} onRetry={reload} />
           <p className="text-sm text-muted">{uz.vocab.offlineReview}</p>
           <Links total={null} />
+          <PronunciationLinks />
         </>
       )}
       {state.status === 'success' && (
@@ -44,6 +46,7 @@ export function VocabHubPage() {
             )}
           </Card>
           <Links total={state.data.totalWords} />
+          <PronunciationLinks />
         </>
       )}
     </div>
