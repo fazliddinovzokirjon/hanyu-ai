@@ -1,0 +1,130 @@
+{
+  "code": "introductions",
+  "stage": "absolute-beginner",
+  "position": 7,
+  "kind": "DIALOGUE",
+  "titleUz": "Oʻzingizni tanishtirish",
+  "titleZh": "自我介绍",
+  "titlePinyin": "zìwǒ jièshào",
+  "summaryUz": "Ismingizni, qayerdan ekaningizni va kasbingizni aytishni, suhbatdoshingizdan ham shularni soʻrashni oʻrganasiz.",
+  "estimatedMinutes": 18,
+  "prerequisites": ["greetings"],
+  "objectives": [
+    "Ismingizni aytib, suhbatdoshning ismini soʻray olish",
+    "Qaysi davlatdan ekaningizni ayta olish",
+    "是 va 很 ni toʻgʻri ishlata olish"
+  ],
+  "words": ["我", "你", "他", "她", "叫", "什么", "名字", "是", "人", "中国", "乌兹别克斯坦", "哪", "国", "很", "高兴", "认识", "学生", "也", "中国人"],
+  "sentences": [
+    { "key": "ni-jiao-shenme", "hanzi": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "uz": "Ismingiz nima?" },
+    { "key": "wo-jiao-ali", "hanzi": "我叫阿里。", "pinyin": "Wǒ jiào Ālǐ.", "uz": "Mening ismim Ali." },
+    { "key": "wo-shi-wuzibiekesitan-ren", "hanzi": "我是乌兹别克斯坦人。", "pinyin": "Wǒ shì Wūzībiékèsītǎn rén.", "uz": "Men oʻzbekistonlikman." },
+    { "key": "ni-shi-na-guo-ren", "hanzi": "你是哪国人？", "pinyin": "Nǐ shì nǎ guó rén?", "uz": "Siz qaysi davlatdansiz?" },
+    { "key": "wo-shi-xuesheng", "hanzi": "我是学生。", "pinyin": "Wǒ shì xuésheng.", "uz": "Men talabaman." },
+    { "key": "ta-shi-zhongguoren", "hanzi": "她是中国人。", "pinyin": "Tā shì Zhōngguórén.", "uz": "U xitoylik." },
+    { "key": "renshi-ni-hen-gaoxing", "hanzi": "认识你很高兴。", "pinyin": "Rènshi nǐ hěn gāoxìng.", "uz": "Tanishganimdan xursandman." },
+    { "key": "wo-ye-hen-gaoxing", "hanzi": "我也很高兴。", "pinyin": "Wǒ yě hěn gāoxìng.", "uz": "Men ham xursandman." }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Ismni aytish va soʻrash",
+      "paragraphs": [
+        "Ismni aytish uchun 叫 (jiào) — «ismi … boʻlmoq» feʼli ishlatiladi: 我叫阿里 (wǒ jiào Ālǐ) — «Mening ismim Ali».",
+        "Soʻrash: 你叫什么名字 (nǐ jiào shénme míngzi)? Soʻroq soʻzi 什么 (shénme) javobdagi soʻz turadigan joyda qoladi — oʻzbek tilidagi kabi."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Qayerdansiz?",
+      "paragraphs": [
+        "Davlat nomi + 人 (rén) = shu davlat odami: 中国人 (Zhōngguórén) — xitoylik.",
+        "Oʻzbekiston xitoychada 乌兹别克斯坦 (Wūzībiékèsītǎn): 我是乌兹别克斯坦人 — «Men oʻzbekistonlikman».",
+        "Soʻrash: 你是哪国人 (nǐ shì nǎ guó rén)? — «Siz qaysi davlatdansiz?»"
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "是 va 很",
+      "bullets": [
+        "是 (shì) — «…dir», faqat ot bilan: 我是学生 — «Men talabaman».",
+        "Sifat bilan 是 ishlatilmaydi, oʻrniga odatda 很 (hěn) qoʻyiladi: 我很高兴 — «Men xursandman». «我是高兴» deyish notoʻgʻri.",
+        "也 (yě) — «ham», feʼl yoki sifatdan oldin turadi: 我也很高兴 — «Men ham xursandman»."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Dars soʻzlari", "words": ["我", "你", "他", "她", "叫", "什么", "名字", "人", "中国", "乌兹别克斯坦", "哪", "国", "高兴", "认识", "也", "中国人"] },
+    { "kind": "EXAMPLES", "titleUz": "Tanishuv suhbati", "sentences": ["ni-jiao-shenme", "wo-jiao-ali", "ni-shi-na-guo-ren", "wo-shi-wuzibiekesitan-ren", "wo-shi-xuesheng", "ta-shi-zhongguoren", "renshi-ni-hen-gaoxing", "wo-ye-hen-gaoxing"] },
+    {
+      "kind": "TIP",
+      "titleUz": "Talaffuz",
+      "text": "他 va 她 bir xil aytiladi: tā. Ogʻzaki nutqda «u» erkak yoki ayol ekanini faqat vaziyatdan bilasiz."
+    }
+  ],
+  "practice": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "INTRODUCTIONS",
+      "questionUz": "«Ismingiz nima?» xitoychada qanday?",
+      "options": ["你叫什么名字？", "你是哪国人？", "认识你很高兴。", "我是学生。"], "answer": 0
+    },
+    {
+      "type": "SENTENCE_ORDER", "topic": "INTRODUCTIONS",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang.",
+      "sentence": "wo-shi-wuzibiekesitan-ren"
+    },
+    {
+      "type": "FILL_BLANK", "topic": "QUESTIONS",
+      "questionUz": "Boʻsh joyni toʻldiring.",
+      "sentence": "ni-jiao-shenme", "blank": 2, "options": ["什么", "哪", "吗"]
+    },
+    {
+      "type": "MATCHING", "topic": "VOCABULARY", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Olmoshlarni maʼnosi bilan juftlang.",
+      "pairs": [["我", "men"], ["你", "sen"], ["他", "u (erkak)"], ["她", "u (ayol)"]]
+    },
+    {
+      "type": "LISTENING", "topic": "INTRODUCTIONS", "optionsKind": "hanzi",
+      "questionUz": "Tinglang. Qaysi gap aytildi?",
+      "speak": "认识你很高兴", "options": ["认识你很高兴。", "我也很高兴。", "你叫什么名字？"], "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "VOCABULARY",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "名字", "options": ["míngzi", "mìngzì", "míngzì", "mǐngzi"], "answer": 0
+    }
+  ],
+  "assessment": [
+    {
+      "type": "TRANSLATION", "topic": "INTRODUCTIONS", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "wo-shi-xuesheng", "distractors": ["老师", "吗"]
+    },
+    {
+      "type": "SENTENCE_ORDER", "topic": "INTRODUCTIONS",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang.",
+      "sentence": "renshi-ni-hen-gaoxing",
+      "alsoAccept": [["很", "高兴", "认识", "你"]]
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Qaysi gap notoʻgʻri?",
+      "options": ["我是高兴。", "我很高兴。", "我是学生。", "她是中国人。"], "answer": 0,
+      "explanationUz": "Sifat (高兴) bilan 是 ishlatilmaydi; toʻgʻrisi: 我很高兴。"
+    },
+    {
+      "type": "TRANSLATION", "topic": "INTRODUCTIONS", "direction": "ZH_UZ",
+      "questionUz": "Gapni tarjima qiling.",
+      "sentence": "ni-shi-na-guo-ren",
+      "options": ["Siz qaysi davlatdansiz?", "Ismingiz nima?", "Siz talabamisiz?", "Siz qayerdasiz?"], "answer": 0
+    },
+    {
+      "type": "FILL_BLANK", "topic": "INTRODUCTIONS",
+      "questionUz": "Boʻsh joyni toʻldiring: «Men ham xursandman».",
+      "sentence": "wo-ye-hen-gaoxing", "blank": 1, "options": ["也", "是", "吗"]
+    },
+    {
+      "type": "MATCHING", "topic": "VOCABULARY", "rightKind": "pinyin",
+      "questionUz": "Soʻzni pinyini bilan juftlang.",
+      "pairs": [["我", "wǒ"], ["叫", "jiào"], ["人", "rén"], ["国", "guó"]]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "code": "tones",
+  "stage": "absolute-beginner",
+  "position": 2,
+  "kind": "TONES",
+  "titleUz": "Toʻrt ohang va neytral ohang",
+  "titleZh": "声调",
+  "titlePinyin": "shēngdiào",
+  "summaryUz": "Xitoy tilining toʻrtta asosiy ohangi va neytral ohangni, ohang belgisi qaysi harf ustiga qoʻyilishini oʻrganasiz.",
+  "estimatedMinutes": 15,
+  "prerequisites": ["pinyin-intro"],
+  "objectives": [
+    "Toʻrt ohang va neytral ohangni eshitib farqlay olish",
+    "Ohang belgisini toʻgʻri unli ustiga qoʻya olish",
+    "Oddiy soʻzlarni toʻgʻri ohang bilan oʻqiy olish"
+  ],
+  "words": ["妈妈", "爸爸", "书", "茶", "水", "饭", "好", "是"],
+  "sentences": [
+    { "key": "wo-he-cha", "hanzi": "我喝茶。", "pinyin": "Wǒ hē chá.", "uz": "Men choy ichaman." },
+    { "key": "baba-he-shui", "hanzi": "爸爸喝水。", "pinyin": "Bàba hē shuǐ.", "uz": "Dadam suv ichyapti." },
+    { "key": "zhe-shi-shu", "hanzi": "这是书。", "pinyin": "Zhè shì shū.", "uz": "Bu — kitob." },
+    { "key": "wo-ai-mama", "hanzi": "我爱妈妈。", "pinyin": "Wǒ ài māma.", "uz": "Men onamni yaxshi koʻraman." }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Ohang nima?",
+      "paragraphs": [
+        "Ohang — boʻgʻin aytilayotganda ovoz balandligining qanday oʻzgarishi. Xitoy tilining umumxalq shaklida — 普通话 (pǔtōnghuà) — toʻrtta asosiy ohang va bitta neytral (yengil) ohang bor.",
+        "Ovoz balandligini 1 dan (eng past) 5 gacha (eng baland) boʻlgan shkala bilan tasvirlash qulay. Quyidagi jadvalda har bir ohang shu shkalada koʻrsatilgan."
+      ]
+    },
+    {
+      "kind": "TABLE",
+      "titleUz": "Ohanglar jadvali",
+      "columns": ["Ohang", "Belgi", "Balandlik", "Qanday aytiladi"],
+      "rows": [
+        ["1-ohang", "ā", "5 → 5", "Baland va tekis, xuddi ashulada uzun nota tortgandek"],
+        ["2-ohang", "á", "3 → 5", "Pastroqdan yuqoriga koʻtariladi, hayron boʻlib «a?» deb soʻragandek"],
+        ["3-ohang", "ǎ", "2 → 1 → 4", "Past tushib, keyin koʻtariladi. Gap ichida koʻpincha faqat past qismi aytiladi"],
+        ["4-ohang", "à", "5 → 1", "Yuqoridan keskin pastga tushadi, qatʼiy «yoʻq!» deyayotgandek"],
+        ["Neytral", "belgisiz", "qisqa", "Qisqa va yengil aytiladi, balandligi oldingi boʻgʻinga bogʻliq"]
+      ],
+      "captionUz": "Lugʻatlarda ohang baʼzan raqam bilan yoziladi: ma1, ma2, ma3, ma4 va neytral uchun ma5."
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Ohang belgisi qayerga qoʻyiladi?",
+      "paragraphs": ["Bir boʻgʻinda bir nechta unli boʻlsa, belgi quyidagi tartibda qoʻyiladi:"],
+      "bullets": [
+        "a yoki e boʻlsa — ularning ustiga: hǎo, xiè.",
+        "ou birikmasida — o ustiga: dōu.",
+        "Qolgan hollarda — oxirgi unli ustiga: guì, liù.",
+        "Belgi yoʻq boʻlsa — bu neytral ohang."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Neytral ohang",
+      "paragraphs": [
+        "Neytral ohang yuklamalarda va takrorlangan qarindoshlik soʻzlarining ikkinchi boʻgʻinida uchraydi: 妈妈 (māma), 爸爸 (bàba), 谢谢 (xièxie). Uni qisqa va kuchsiz ayting — urgʻu birinchi boʻgʻinda."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Dars soʻzlari", "words": ["妈妈", "爸爸", "书", "茶", "水", "饭", "好", "是"] },
+    { "kind": "EXAMPLES", "titleUz": "Gaplar", "sentences": ["wo-he-cha", "baba-he-shui", "zhe-shi-shu", "wo-ai-mama"] },
+    {
+      "kind": "TIP",
+      "titleUz": "Mashq usuli",
+      "text": "Ohangni qoʻl bilan koʻrsatib ayting: 1-ohangda qoʻlni tekis yuriting, 2-ohangda yuqoriga, 3-ohangda pastga va yana biroz yuqoriga, 4-ohangda keskin pastga. Bu usul koʻp oʻqituvchilar tomonidan qoʻllaniladi."
+    }
+  ],
+  "practice": [
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "TONES",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "茶", "options": ["chā", "chá", "chǎ", "chà"], "answer": 1,
+      "explanationUz": "茶 (chá) — choy, 2-ohang."
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "TONES", "verifyTone": { "syllable": 0 },
+      "questionUz": "Bu soʻz nechanchi ohangda aytiladi?",
+      "hanzi": "水", "showPinyin": false,
+      "options": ["1-ohang", "2-ohang", "3-ohang", "4-ohang"], "answer": 2,
+      "explanationUz": "水 (shuǐ) — suv, 3-ohang."
+    },
+    {
+      "type": "LISTENING", "topic": "TONES", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi soʻz aytildi?",
+      "speak": "书", "options": ["shū", "shú", "shǔ", "shù"], "answer": 0
+    },
+    {
+      "type": "MATCHING", "topic": "VOCABULARY", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Soʻzlarni maʼnosi bilan juftlang.",
+      "pairs": [["书", "kitob"], ["茶", "choy"], ["水", "suv"], ["好", "yaxshi"]]
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "TONES",
+      "questionUz": "«gui» boʻgʻinini 4-ohangda qanday yozish toʻgʻri?",
+      "options": ["guì", "gùi", "gúi", "guí"], "answer": 0,
+      "explanationUz": "a, e yoki ou boʻlmasa, belgi oxirgi unliga — i ustiga qoʻyiladi: guì."
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "TONES",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "妈妈", "options": ["māma", "māmā", "mǎma", "mámá"], "answer": 0,
+      "explanationUz": "Ikkinchi 妈 neytral ohangda — belgisiz yoziladi."
+    }
+  ],
+  "assessment": [
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "TONES",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "饭", "options": ["fān", "fán", "fǎn", "fàn"], "answer": 3
+    },
+    {
+      "type": "LISTENING", "topic": "TONES", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi soʻz aytildi?",
+      "speak": "水", "options": ["shuī", "shuí", "shuǐ", "shuì"], "answer": 2
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "TONES", "verifyTone": { "syllable": 0 },
+      "questionUz": "Bu soʻz nechanchi ohangda aytiladi?",
+      "hanzi": "好", "showPinyin": false,
+      "options": ["1-ohang", "2-ohang", "3-ohang", "4-ohang"], "answer": 2
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "TONES",
+      "questionUz": "Neytral ohang qanday aytiladi?",
+      "options": ["Qisqa va yengil, belgisiz yoziladi", "Eng baland va choʻziq", "Pastdan yuqoriga koʻtarilib", "Har doim 4-ohang kabi"],
+      "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "TONES",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "爸爸", "options": ["bàba", "bābā", "bǎba", "bába"], "answer": 0
+    },
+    {
+      "type": "FILL_BLANK", "topic": "VOCABULARY",
+      "questionUz": "Boʻsh joyni toʻldiring.",
+      "sentence": "wo-he-cha", "blank": 2, "options": ["茶", "书", "好"]
+    }
+  ]
+}

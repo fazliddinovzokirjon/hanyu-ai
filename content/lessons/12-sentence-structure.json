@@ -1,0 +1,141 @@
+{
+  "code": "sentence-structure",
+  "stage": "absolute-beginner",
+  "position": 12,
+  "kind": "GRAMMAR",
+  "titleUz": "Kundalik gap tuzilishi",
+  "titleZh": "句子",
+  "titlePinyin": "jùzi",
+  "summaryUz": "Xitoycha gapning asosiy tartibini, vaqt va joyning oʻrnini, 不 va 没有 bilan inkorni hamda 想, 要, 喜欢, 也, 都 soʻzlarini oʻrganasiz.",
+  "estimatedMinutes": 20,
+  "prerequisites": ["questions", "time"],
+  "objectives": [
+    "Ega — feʼl — toʻldiruvchi tartibida gap tuza olish",
+    "Vaqt va joyni feʼldan oldin qoʻya olish",
+    "不 va 没有 bilan inkor gap tuza olish",
+    "想, 要, 喜欢, 也, 都 ni gapda ishlata olish"
+  ],
+  "words": ["有", "没有", "想", "要", "喜欢", "学习", "工作", "都", "我们", "他们", "在", "学校", "医生", "吃饭", "咖啡"],
+  "sentences": [
+    { "key": "jintian-zai-xuexiao", "hanzi": "我今天在学校学习。", "pinyin": "Wǒ jīntiān zài xuéxiào xuéxí.", "uz": "Men bugun maktabda oʻqiyman." },
+    { "key": "wo-bu-he-kafei", "hanzi": "我不喝咖啡。", "pinyin": "Wǒ bù hē kāfēi.", "uz": "Men qahva ichmayman." },
+    { "key": "wo-meiyou-gege", "hanzi": "我没有哥哥。", "pinyin": "Wǒ méiyǒu gēge.", "uz": "Mening akam yoʻq." },
+    { "key": "wo-xiang-he-shui", "hanzi": "我想喝水。", "pinyin": "Wǒ xiǎng hē shuǐ.", "uz": "Men suv ichmoqchiman." },
+    { "key": "wo-xihuan-xuexi-hanyu", "hanzi": "我喜欢学习汉语。", "pinyin": "Wǒ xǐhuan xuéxí Hànyǔ.", "uz": "Men xitoy tilini oʻrganishni yoqtiraman." },
+    { "key": "women-dou-shi-xuesheng", "hanzi": "我们都是学生。", "pinyin": "Wǒmen dōu shì xuésheng.", "uz": "Biz hammamiz talabamiz." },
+    { "key": "ta-shi-yisheng", "hanzi": "他是医生，我也是医生。", "pinyin": "Tā shì yīshēng, wǒ yě shì yīshēng.", "uz": "U shifokor, men ham shifokorman." },
+    { "key": "wo-yao-mifan", "hanzi": "我要米饭。", "pinyin": "Wǒ yào mǐfàn.", "uz": "Menga guruch bering." },
+    { "key": "tamen-zai-beijing-gongzuo", "hanzi": "他们在北京工作。", "pinyin": "Tāmen zài Běijīng gōngzuò.", "uz": "Ular Pekinda ishlaydi." }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Asosiy tartib: ega — feʼl — toʻldiruvchi",
+      "paragraphs": [
+        "Oʻzbek tilida feʼl gap oxirida keladi: «Men choy ichaman». Xitoy tilida feʼl toʻldiruvchidan oldin turadi: 我喝茶 (wǒ hē chá) — soʻzma-soʻz «men ichaman choy».",
+        "Xitoy tilida feʼl shaxs, son yoki zamonga qarab oʻzgarmaydi: 我喝, 你喝, 他们喝 — hammasida 喝."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Vaqt va joy feʼldan oldin",
+      "paragraphs": [
+        "Tartib: ega + vaqt + joy + feʼl + toʻldiruvchi. 我今天在学校学习 (wǒ jīntiān zài xuéxiào xuéxí) — «Men bugun maktabda oʻqiyman». Joy 在 (zài) bilan beriladi.",
+        "Vaqt soʻzi ega oldiga ham chiqishi mumkin: 今天我在学校学习 — bu ham toʻgʻri."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Inkor: 不 va 没有",
+      "bullets": [
+        "不 (bù) — feʼl yoki sifatdan oldin: 我不喝咖啡 — «Men qahva ichmayman».",
+        "有 (yǒu) — «bor», uning inkori faqat 没有 (méiyǒu): 我没有哥哥 — «Mening akam yoʻq». «不有» deyilmaydi."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Xohish va yoqtirish",
+      "bullets": [
+        "想 (xiǎng) + feʼl — «…moqchiman»: 我想喝水.",
+        "要 (yào) + ot — «…ni xohlayman, menga … bering»: 我要米饭. Restoranda buyurtma berishda koʻp ishlatiladi.",
+        "喜欢 (xǐhuan) — «yoqtirmoq»: 我喜欢学习汉语."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "也 va 都",
+      "paragraphs": [
+        "也 (yě) — «ham», 都 (dōu) — «hammasi». Ikkalasi ham egadan keyin, feʼldan oldin turadi: 我们都是学生 — «Biz hammamiz talabamiz»; 我也是医生 — «Men ham shifokorman»."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Dars soʻzlari", "words": ["有", "没有", "想", "要", "喜欢", "学习", "工作", "都", "我们", "他们", "在", "学校", "医生", "吃饭", "咖啡"] },
+    { "kind": "EXAMPLES", "titleUz": "Gaplar", "sentences": ["wo-he-cha", "jintian-zai-xuexiao", "wo-bu-he-kafei", "wo-meiyou-gege", "wo-xiang-he-shui", "wo-yao-mifan", "wo-xihuan-xuexi-hanyu", "women-dou-shi-xuesheng", "ta-shi-yisheng", "tamen-zai-beijing-gongzuo"] }
+  ],
+  "practice": [
+    {
+      "type": "SENTENCE_ORDER", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang: «Men bugun maktabda oʻqiyman».",
+      "sentence": "jintian-zai-xuexiao",
+      "alsoAccept": [["今天", "我", "在", "学校", "学习"]]
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Qaysi gap toʻgʻri?",
+      "options": ["我没有哥哥。", "我不有哥哥。", "我没哥哥有。", "我有不哥哥。"], "answer": 0,
+      "explanationUz": "有 ning inkori faqat 没有."
+    },
+    {
+      "type": "FILL_BLANK", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Boʻsh joyni toʻldiring: «Biz hammamiz talabamiz».",
+      "sentence": "women-dou-shi-xuesheng", "blank": 1, "options": ["都", "很", "吗"]
+    },
+    {
+      "type": "TRANSLATION", "topic": "SENTENCE_STRUCTURE", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "wo-xiang-he-shui", "distractors": ["茶", "不"]
+    },
+    {
+      "type": "MATCHING", "topic": "VOCABULARY", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Feʼllarni maʼnosi bilan juftlang.",
+      "pairs": [["喜欢", "yoqtirmoq"], ["学习", "oʻrganmoq, oʻqimoq"], ["工作", "ishlamoq; ish"], ["想", "xohlamoq; oʻylamoq"]]
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Xitoycha gapda vaqt soʻzi qayerda turadi?",
+      "options": ["Feʼldan oldin (ega oldida yoki egadan keyin)", "Gap oxirida", "Faqat feʼldan keyin", "Toʻldiruvchidan keyin"], "answer": 0
+    }
+  ],
+  "assessment": [
+    {
+      "type": "SENTENCE_ORDER", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang: «Ular Pekinda ishlaydi».",
+      "sentence": "tamen-zai-beijing-gongzuo"
+    },
+    {
+      "type": "TRANSLATION", "topic": "SENTENCE_STRUCTURE", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "wo-meiyou-gege", "distractors": ["不", "是"]
+    },
+    {
+      "type": "FILL_BLANK", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Boʻsh joyni toʻldiring: «U shifokor, men ham shifokorman».",
+      "sentence": "ta-shi-yisheng", "blank": 4, "options": ["也", "都", "不"]
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Qaysi gap toʻgʻri?",
+      "options": ["我喜欢学习汉语。", "我学习汉语喜欢。", "喜欢我学习汉语。", "我汉语喜欢学习。"], "answer": 0
+    },
+    {
+      "type": "TRANSLATION", "topic": "SENTENCE_STRUCTURE", "direction": "ZH_UZ",
+      "questionUz": "Gapni tarjima qiling.",
+      "sentence": "wo-yao-mifan",
+      "options": ["Menga guruch bering.", "Men guruch yemayman.", "Menda guruch bor.", "Men guruch yoqtiraman."], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "SENTENCE_STRUCTURE", "optionsKind": "hanzi",
+      "questionUz": "Tinglang. Qaysi gap aytildi?",
+      "speak": "我们都是学生", "options": ["我们都是学生。", "我们也是学生。", "我们是不是学生？"], "answer": 0
+    }
+  ]
+}

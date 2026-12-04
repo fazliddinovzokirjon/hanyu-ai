@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5432/hanyu_test}
+    username: ${TEST_DB_USERNAME:hanyu}
+    password: ${TEST_DB_PASSWORD:hanyu}
+  flyway:
+    clean-disabled: false
+
+hanyu:
+  cors:
+    allowed-origins: http://localhost:5173
+  auth:
+    # Fixed test key (base64 of 32 bytes) — test-only, never used elsewhere.
+    jwt-secret: dGVzdC1vbmx5LWtleS1oYW55dS1haS0wMTIzNDU2Nzg5YWJjZGVm
+    bcrypt-strength: 4
+  rate-limit:
+    # Generous by default; RateLimitIntegrationTest overrides with tight limits.
+    login-per-ip: { capacity: 10000, period: 1m }
+    login-per-email: { capacity: 10000, period: 1m }
+    register-per-ip: { capacity: 10000, period: 1m }
+    refresh-per-ip: { capacity: 10000, period: 1m }
+    api-per-user: { capacity: 10000, period: 1m }
+    api-per-ip: { capacity: 10000, period: 1m }

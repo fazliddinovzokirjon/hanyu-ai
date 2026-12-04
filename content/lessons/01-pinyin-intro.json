@@ -1,0 +1,139 @@
+{
+  "code": "pinyin-intro",
+  "stage": "absolute-beginner",
+  "position": 1,
+  "kind": "PINYIN",
+  "titleUz": "Pinyin va xitoycha boʻgʻin",
+  "titleZh": "拼音",
+  "titlePinyin": "pīnyīn",
+  "summaryUz": "Xitoy yozuvi qanday ishlashi, pinyin nima uchun kerakligi va har bir boʻgʻin qanday qismlardan iborat ekanini bilib olasiz.",
+  "estimatedMinutes": 12,
+  "prerequisites": [],
+  "objectives": [
+    "Ieroglif va pinyin oʻrtasidagi farqni tushuntira olish",
+    "Boʻgʻinni bosh tovush, oxirgi qism va ohangga ajrata olish",
+    "mā, má, mǎ, mà boʻgʻinlarini ohangiga qarab farqlay olish"
+  ],
+  "words": ["妈", "麻", "马", "骂", "吗", "拼音", "汉语", "中文"],
+  "sentences": [
+    { "key": "wo-xuexi-hanyu", "hanzi": "我学习汉语。", "pinyin": "Wǒ xuéxí Hànyǔ.", "uz": "Men xitoy tilini oʻrganyapman." },
+    { "key": "zhe-shi-pinyin", "hanzi": "这是拼音。", "pinyin": "Zhè shì pīnyīn.", "uz": "Bu — pinyin." }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Xitoy yozuvi va pinyin",
+      "paragraphs": [
+        "Xitoy tilida soʻzlar harflar bilan emas, ieroglif — 汉字 (hànzì) bilan yoziladi. Har bir ieroglif odatda bitta boʻgʻinni bildiradi va oʻz maʼnosiga ega.",
+        "Ieroglifga qarab uning qanday oʻqilishini har doim ham bilib boʻlmaydi. Shuning uchun 1958-yilda Xitoyda rasmiy lotin yozuvi — pinyin (拼音 pīnyīn) qabul qilingan. Pinyin talaffuzni koʻrsatadi: uni bolalar, chet elliklar va telefonda yozadigan har bir xitoylik ishlatadi.",
+        "Telefonda xitoycha yozish ham pinyin orqali boʻladi: pinyin terasiz, klaviatura mos ieroglifni taklif qiladi.",
+        "Diqqat: pinyin harflari oʻzbek lotin alifbosidagidek oʻqilmaydi. Masalan, x, q, c, zh harflari butunlay boshqa tovushlarni bildiradi. Ularni 3- va 4-darslarda batafsil oʻrganamiz."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Boʻgʻin tuzilishi",
+      "paragraphs": ["Har bir xitoycha boʻgʻin uch qismdan iborat:"],
+      "bullets": [
+        "Bosh tovush — 声母 (shēngmǔ): boʻgʻin boshidagi undosh, masalan m, b, sh.",
+        "Oxirgi qism — 韵母 (yùnmǔ): boʻgʻinning qolgan qismi, masalan a, ao, ang.",
+        "Ohang — 声调 (shēngdiào): ovoz balandligining harakati. U unli ustidagi belgi bilan koʻrsatiladi."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Bir boʻgʻin — besh xil maʼno",
+      "paragraphs": [
+        "mā boʻgʻinida m — bosh tovush, a — oxirgi qism, a ustidagi chiziq esa 1-ohangni bildiradi.",
+        "Bir xil boʻgʻin ohangiga qarab butunlay boshqa soʻz boʻladi. Quyidagi soʻzlarni tinglab, farqini sezishga harakat qiling. Ohanglarni keyingi darsda batafsil oʻrganamiz.",
+        "Baʼzi boʻgʻinlarda bosh tovush boʻlmaydi: 爱 (ài) — sevmoq."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Bir boʻgʻin, toʻrt ohang", "words": ["妈", "麻", "马", "骂", "吗"] },
+    { "kind": "WORDS", "titleUz": "Dars soʻzlari", "words": ["拼音", "汉语", "中文"] },
+    { "kind": "EXAMPLES", "titleUz": "Birinchi gaplar", "sentences": ["wo-xuexi-hanyu", "zhe-shi-pinyin"] },
+    {
+      "kind": "TIP",
+      "titleUz": "Maslahat",
+      "text": "Har bir yangi soʻzni ohangi bilan birga yodlang. mā (ona) va mà (soʻkmoq) — butunlay boshqa soʻzlar, shuning uchun ohangsiz yodlangan soʻz notoʻgʻri tushunilishi mumkin."
+    }
+  ],
+  "practice": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "PINYIN",
+      "questionUz": "Pinyin nima?",
+      "options": ["Xitoycha soʻzlarning lotin harflaridagi talaffuz yozuvi", "Xitoy ieroglifining bir turi", "Xitoy sheʼriyatining bir turi", "Ohanglarni bildiruvchi raqamlar"],
+      "answer": 0,
+      "explanationUz": "Pinyin — ieroglif qanday oʻqilishini koʻrsatadigan rasmiy lotin yozuvi."
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "PINYIN",
+      "questionUz": "mǎ boʻgʻinidagi bosh tovush qaysi?",
+      "options": ["m", "a", "ǎ", "ma"],
+      "answer": 0,
+      "explanationUz": "Bosh tovush — boʻgʻin boshidagi undosh: m. «a» — oxirgi qism, belgi esa ohang."
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "TONES",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "马", "options": ["mā", "má", "mǎ", "mà"], "answer": 2,
+      "explanationUz": "马 (mǎ) — ot. 3-ohang: ovoz pasayib, keyin koʻtariladi."
+    },
+    {
+      "type": "MATCHING", "topic": "VOCABULARY", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Soʻzlarni maʼnosi bilan juftlang.",
+      "pairs": [["妈", "ona"], ["马", "ot"], ["骂", "soʻkmoq"], ["麻", "kanop"]]
+    },
+    {
+      "type": "LISTENING", "topic": "TONES", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi boʻgʻin aytildi?",
+      "speak": "妈", "options": ["mā", "má", "mǎ", "mà"], "answer": 0,
+      "explanationUz": "妈 (mā) — ona. 1-ohang: baland va tekis."
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "TONES", "verifyTone": { "syllable": 0 },
+      "questionUz": "Bu soʻz nechanchi ohangda aytiladi?",
+      "hanzi": "骂", "showPinyin": false,
+      "options": ["1-ohang", "2-ohang", "3-ohang", "4-ohang"], "answer": 3,
+      "explanationUz": "骂 (mà) — 4-ohang: ovoz yuqoridan keskin tushadi."
+    }
+  ],
+  "assessment": [
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "TONES",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "麻", "options": ["mā", "má", "mǎ", "mà"], "answer": 1
+    },
+    {
+      "type": "LISTENING", "topic": "TONES", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi boʻgʻin aytildi?",
+      "speak": "马", "options": ["mā", "má", "mǎ", "mà"], "answer": 2
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "PINYIN",
+      "questionUz": "Boʻgʻinning qaysi qismi soʻz maʼnosini oʻzgartira oladi?",
+      "options": ["Bosh tovush, oxirgi qism va ohang — uchalasi ham", "Faqat ohang", "Faqat bosh tovush", "Hech qaysi"],
+      "answer": 0,
+      "explanationUz": "Masalan, mā va mà faqat ohang bilan, mā va bā faqat bosh tovush bilan farq qiladi — bular boshqa-boshqa soʻzlar."
+    },
+    {
+      "type": "MATCHING", "topic": "TONES", "rightKind": "pinyin",
+      "questionUz": "Ieroglifni pinyini bilan juftlang.",
+      "pairs": [["妈", "mā"], ["麻", "má"], ["马", "mǎ"], ["骂", "mà"]]
+    },
+    {
+      "type": "TRANSLATION", "topic": "VOCABULARY", "direction": "ZH_UZ",
+      "questionUz": "Gapni tarjima qiling.",
+      "sentence": "wo-xuexi-hanyu",
+      "options": ["Men xitoy tilini oʻrganyapman.", "Men xitoyman.", "Bu — pinyin.", "Men xitoy tilida gapiraman."],
+      "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "VOCABULARY", "verifyMeaningOf": "汉语",
+      "questionUz": "Bu soʻz nimani bildiradi?",
+      "hanzi": "汉语", "showPinyin": true,
+      "options": ["xitoy tili", "Xitoy", "xitoylik", "pinyin (lotin harflaridagi talaffuz yozuvi)"],
+      "answer": 0
+    }
+  ]
+}

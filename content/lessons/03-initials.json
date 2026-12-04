@@ -1,0 +1,147 @@
+{
+  "code": "initials",
+  "stage": "absolute-beginner",
+  "position": 3,
+  "kind": "PRONUNCIATION",
+  "titleUz": "Bosh tovushlar",
+  "titleZh": "声母",
+  "titlePinyin": "shēngmǔ",
+  "summaryUz": "Pinyindagi 21 ta bosh tovushni, ayniqsa oʻzbek tilida yoʻq tovushlarni va «havo zarbasi» farqini oʻrganasiz.",
+  "estimatedMinutes": 20,
+  "prerequisites": ["tones"],
+  "objectives": [
+    "21 ta bosh tovushni guruhlab ayta olish",
+    "b–p, d–t, g–k, j–q, zh–ch, z–c juftliklarini havo zarbasi orqali farqlay olish",
+    "j, q, x va zh, ch, sh, r tovushlarini toʻgʻri talaffuz qila olish"
+  ],
+  "words": ["爸爸", "朋友", "米饭", "大", "他", "你", "老师", "哥哥", "看", "喝", "家", "去", "学生", "中国", "吃", "人", "字", "菜", "三"],
+  "sentences": [
+    { "key": "ta-shi-laoshi", "hanzi": "他是老师。", "pinyin": "Tā shì lǎoshī.", "uz": "U — oʻqituvchi." },
+    { "key": "wo-chi-mifan", "hanzi": "我吃米饭。", "pinyin": "Wǒ chī mǐfàn.", "uz": "Men guruch yeyman." },
+    { "key": "ni-kan-shu", "hanzi": "你看书。", "pinyin": "Nǐ kàn shū.", "uz": "Sen kitob oʻqiyapsan." }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Eng muhim farq: havo zarbasi",
+      "paragraphs": [
+        "Oʻzbek tilida b va p farqi — jarangli va jarangsizlikda. Xitoy tilida esa b ham, p ham jarangsiz; ular orasidagi farq — havo zarbasida (aspiratsiyada).",
+        "b, d, g, j, zh, z — havo puflamasdan aytiladi. p, t, k, q, ch, c — kuchli havo zarbasi bilan aytiladi.",
+        "Sinab koʻring: kaftingizni ogʻzingiz oldida tuting. pā deganda kaftingizga havo urilishi kerak, bā deganda deyarli sezilmasligi kerak."
+      ]
+    },
+    {
+      "kind": "TABLE",
+      "titleUz": "21 ta bosh tovush",
+      "columns": ["Guruh", "Pinyin", "Qanday aytiladi"],
+      "rows": [
+        ["Lab tovushlari", "b", "Havo puflamasdan, jarangsiz «p» ga yaqin (oʻzbekcha «b» dan yumshoqroq)"],
+        ["Lab tovushlari", "p", "Kuchli havo zarbasi bilan «p»"],
+        ["Lab tovushlari", "m", "Oʻzbekcha «m»"],
+        ["Lab tovushlari", "f", "Oʻzbekcha «f»"],
+        ["Til uchi", "d", "Havo puflamasdan, jarangsiz «t» ga yaqin"],
+        ["Til uchi", "t", "Kuchli havo zarbasi bilan «t»"],
+        ["Til uchi", "n", "Oʻzbekcha «n»"],
+        ["Til uchi", "l", "Oʻzbekcha «l»"],
+        ["Til orqasi", "g", "Havo puflamasdan, jarangsiz «k» ga yaqin"],
+        ["Til orqasi", "k", "Kuchli havo zarbasi bilan «k»"],
+        ["Til orqasi", "h", "Oʻzbekcha «x» ga yaqin, lekin yumshoqroq"],
+        ["Tanglay", "j", "Yumshoq «ch» va «j» oraligʻi; til uchi pastki tishlar ortida, havo puflamasdan"],
+        ["Tanglay", "q", "j kabi, lekin kuchli havo zarbasi bilan (yumshoq «ch»)"],
+        ["Tanglay", "x", "Yumshoq «sh» va «s» oraligʻi; lablar tabassum holatida"],
+        ["Qayrilgan til", "zh", "Til uchi tanglayga qayrilib, havo puflamasdan; qattiq «j» ga yaqin"],
+        ["Qayrilgan til", "ch", "zh kabi, lekin kuchli havo zarbasi bilan; qattiq «ch»"],
+        ["Qayrilgan til", "sh", "Til uchi orqaga qayrilgan holda «sh»"],
+        ["Qayrilgan til", "r", "Til qayrilgan holda, «jurnal» soʻzidagi «j» bilan «r» oraligʻi"],
+        ["Tish tovushlari", "z", "Havo puflamasdan «ts» («dz» ga yaqin)"],
+        ["Tish tovushlari", "c", "Kuchli havo zarbasi bilan «ts»"],
+        ["Tish tovushlari", "s", "Oʻzbekcha «s»"]
+      ],
+      "captionUz": "Oʻzbekcha tovushlar faqat yaqin oʻxshatish. Haqiqiy talaffuzni tinglab, takrorlab oʻrganing."
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Oʻzbek tilida yoʻq tovushlar",
+      "bullets": [
+        "x — oʻzbekcha «x» emas! 学生 (xuésheng) soʻzidagi x yumshoq «sh» ga oʻxshaydi.",
+        "q — oʻzbekcha «q» emas! 去 (qù) — havo bilan aytiladigan yumshoq «ch».",
+        "c — «ts» kabi: 菜 (cài).",
+        "zh, ch, sh, r — til uchi yuqoriga va biroz orqaga qayriladi: 中国 (Zhōngguó), 吃 (chī), 人 (rén)."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Har bir bosh tovush uchun soʻz", "words": ["爸爸", "朋友", "米饭", "大", "他", "你", "老师", "哥哥", "看", "喝", "家", "去", "学生", "中国", "吃", "人", "字", "菜", "三"] },
+    { "kind": "EXAMPLES", "titleUz": "Gaplar", "sentences": ["ta-shi-laoshi", "wo-chi-mifan", "ni-kan-shu"] },
+    {
+      "kind": "TIP",
+      "titleUz": "Maslahat",
+      "text": "zh, ch, sh ni z, c, s bilan adashtirmang: birinchilarida til uchi qayriladi, ikkinchilarida til uchi tishlar orqasida turadi. Oyna oldida mashq qilish foydali."
+    }
+  ],
+  "practice": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "INITIALS",
+      "questionUz": "Qaysi juftlikda farq faqat havo zarbasida?",
+      "options": ["b — p", "m — n", "f — h", "l — r"], "answer": 0,
+      "explanationUz": "b va p ikkalasi ham jarangsiz; p kuchli havo zarbasi bilan aytiladi."
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "INITIALS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "去", "options": ["qù", "jù", "xù", "cù"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "INITIALS", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi boʻgʻin aytildi?",
+      "speak": "吃", "options": ["chī", "qī", "cī", "shī"], "answer": 0
+    },
+    {
+      "type": "MATCHING", "topic": "INITIALS", "rightKind": "pinyin",
+      "questionUz": "Soʻzni pinyini bilan juftlang.",
+      "pairs": [["家", "jiā"], ["去", "qù"], ["学生", "xuésheng"], ["中国", "Zhōngguó"]]
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "INITIALS",
+      "questionUz": "Pinyindagi «x» qanday tovush?",
+      "options": ["Yumshoq «sh» va «s» oraligʻidagi tovush", "Oʻzbekcha «x» (xat soʻzidagi kabi)", "«ks» qoʻshma tovushi", "Oʻzbekcha «z»"],
+      "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "INITIALS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "人", "options": ["rén", "lén", "zhén", "shén"], "answer": 0
+    }
+  ],
+  "assessment": [
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "INITIALS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "菜", "options": ["cài", "zài", "sài", "chài"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "INITIALS", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi boʻgʻin aytildi?",
+      "speak": "字", "options": ["zì", "cì", "sì", "zhì"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "INITIALS",
+      "questionUz": "zh, ch, sh, r tovushlarida til qanday holatda boʻladi?",
+      "options": ["Til uchi yuqoriga va biroz orqaga qayriladi", "Til uchi pastki tishlarga tegadi", "Lablar yumaloqlanadi", "Til butunlay tekis yotadi"],
+      "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "INITIALS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "看", "options": ["kàn", "gàn", "hàn", "kān"], "answer": 0
+    },
+    {
+      "type": "MATCHING", "topic": "VOCABULARY", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Soʻzlarni maʼnosi bilan juftlang.",
+      "pairs": [["老师", "oʻqituvchi, ustoz"], ["朋友", "doʻst"], ["学生", "talaba, oʻquvchi"], ["哥哥", "aka"]]
+    },
+    {
+      "type": "SENTENCE_ORDER", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang.",
+      "sentence": "ta-shi-laoshi"
+    }
+  ]
+}

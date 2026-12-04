@@ -1,0 +1,121 @@
+{
+  "code": "time",
+  "stage": "absolute-beginner",
+  "position": 10,
+  "kind": "VOCABULARY",
+  "titleUz": "Vaqt",
+  "titleZh": "时间",
+  "titlePinyin": "shíjiān",
+  "summaryUz": "Soatni aytish va soʻrashni, kun qismlarini hamda vaqt soʻzining gapdagi oʻrnini oʻrganasiz.",
+  "estimatedMinutes": 15,
+  "prerequisites": ["dates"],
+  "objectives": [
+    "«Soat necha?» deb soʻray olish va javob bera olish",
+    "点, 分 va 半 bilan vaqtni ayta olish",
+    "Vaqt soʻzini feʼldan oldin qoʻya olish"
+  ],
+  "words": ["现在", "点", "分", "半", "几点", "早上", "上午", "下午", "晚上"],
+  "sentences": [
+    { "key": "xianzai-ji-dian", "hanzi": "现在几点？", "pinyin": "Xiànzài jǐ diǎn?", "uz": "Hozir soat necha?" },
+    { "key": "xianzai-ba-dian", "hanzi": "现在八点。", "pinyin": "Xiànzài bā diǎn.", "uz": "Hozir soat sakkiz." },
+    { "key": "liang-dian-ban", "hanzi": "现在两点半。", "pinyin": "Xiànzài liǎng diǎn bàn.", "uz": "Hozir soat ikki yarim." },
+    { "key": "xiawu-san-dian-shi-fen", "hanzi": "现在下午三点十分。", "pinyin": "Xiànzài xiàwǔ sān diǎn shí fēn.", "uz": "Hozir kunduzi soat uchdan oʻn daqiqa oʻtdi." },
+    { "key": "wanshang-qi-dian", "hanzi": "我晚上七点吃饭。", "pinyin": "Wǒ wǎnshang qī diǎn chīfàn.", "uz": "Men kechqurun soat yettida ovqatlanaman." },
+    { "key": "shangwu-xuexi", "hanzi": "我上午学习汉语。", "pinyin": "Wǒ shàngwǔ xuéxí Hànyǔ.", "uz": "Men tushgacha xitoy tilini oʻrganaman." }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Soat: 点, 分, 半",
+      "bullets": [
+        "Soat — son + 点 (diǎn): 八点 (bā diǎn) — soat sakkiz.",
+        "Daqiqa — son + 分 (fēn): 八点十分 (bā diǎn shí fēn) — sakkizdan oʻn daqiqa oʻtdi.",
+        "Yarim — 半 (bàn): 八点半 (bā diǎn bàn) — sakkiz yarim.",
+        "Soat ikki — 两点 (liǎng diǎn), «二点» emas."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Kun qismlari",
+      "paragraphs": [
+        "Kun qismi soatdan oldin aytiladi: 下午三点 (xiàwǔ sān diǎn) — kunduzi soat uch (15:00).",
+        "早上 (zǎoshang) — erta tong, 上午 (shàngwǔ) — tushgacha, 下午 (xiàwǔ) — tushdan keyin, 晚上 (wǎnshang) — kechqurun."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Vaqt soʻzi feʼldan oldin",
+      "paragraphs": [
+        "Xitoy tilida vaqt doim feʼldan oldin turadi — ega oldidan yoki egadan keyin: 我晚上七点吃饭 yoki 晚上七点我吃饭. «我吃饭晚上七点» deyish notoʻgʻri."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Dars soʻzlari", "words": ["现在", "点", "分", "半", "几点", "早上", "上午", "下午", "晚上"] },
+    { "kind": "EXAMPLES", "titleUz": "Gaplar", "sentences": ["xianzai-ji-dian", "xianzai-ba-dian", "liang-dian-ban", "xiawu-san-dian-shi-fen", "wanshang-qi-dian", "shangwu-xuexi"] }
+  ],
+  "practice": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "TIME",
+      "questionUz": "8:30 xitoychada qanday aytiladi?",
+      "options": ["八点半", "半八点", "八半点", "八点分半"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "TIME",
+      "questionUz": "Soat 2:00 qanday aytiladi?",
+      "options": ["两点", "二点", "两个点", "二个点"], "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "TIME",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "晚上", "options": ["wǎnshang", "wānshàng", "wǎnshàng", "wánshang"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "TIME", "optionsKind": "uz", "verifyMeaningOf": "现在",
+      "questionUz": "Tinglang. Bu soʻz nimani bildiradi?",
+      "speak": "现在", "options": ["hozir", "kechqurun", "ertaga", "yarim"], "answer": 0
+    },
+    {
+      "type": "FILL_BLANK", "topic": "QUESTIONS",
+      "questionUz": "Boʻsh joyni toʻldiring: «Hozir soat necha?»",
+      "sentence": "xianzai-ji-dian", "blank": 1, "options": ["几", "多少", "什么"]
+    },
+    {
+      "type": "MATCHING", "topic": "TIME", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Kun qismlarini juftlang.",
+      "pairs": [["早上", "erta tong"], ["上午", "tushgacha (ertalab)"], ["下午", "tushdan keyin"], ["晚上", "kechqurun"]]
+    }
+  ],
+  "assessment": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "TIME",
+      "questionUz": "下午三点十分 — bu qaysi vaqt?",
+      "options": ["15:10", "03:10", "10:03", "13:10"], "answer": 0
+    },
+    {
+      "type": "SENTENCE_ORDER", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang: «Men kechqurun soat yettida ovqatlanaman».",
+      "sentence": "wanshang-qi-dian",
+      "alsoAccept": [["晚上", "七", "点", "我", "吃饭"]]
+    },
+    {
+      "type": "LISTENING", "topic": "TIME", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi soʻz aytildi?",
+      "speak": "半", "options": ["bàn", "bān", "pàn", "bǎn"], "answer": 0
+    },
+    {
+      "type": "TRANSLATION", "topic": "TIME", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "xianzai-ba-dian", "distractors": ["半", "几"]
+    },
+    {
+      "type": "TRANSLATION", "topic": "TIME", "direction": "ZH_UZ",
+      "questionUz": "Gapni tarjima qiling.",
+      "sentence": "liang-dian-ban",
+      "options": ["Hozir soat ikki yarim.", "Hozir soat ikki.", "Hozir soat oʻn ikki.", "Hozir soat yarim."], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Qaysi gap toʻgʻri?",
+      "options": ["我上午学习汉语。", "我学习汉语上午。", "学习我上午汉语。", "我学习上午汉语。"], "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "course": "zh-practical",
+  "verifiedAt": "2026-12-03T00:00:00Z",
+  "sources": [
+    {
+      "code": "CC-CEDICT",
+      "title": "CC-CEDICT Chinese–English dictionary (MDBG)",
+      "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+      "license": "CC BY-SA 4.0",
+      "version": "2023-11-07",
+      "notes": "Characters, pinyin readings and English glosses. Extract kept in content/sources/cedict-extract.u8."
+    },
+    {
+      "code": "HSK-LISTS",
+      "title": "Complete HSK Vocabulary (HSK 2.0 and HSK 3.0 word lists)",
+      "url": "https://github.com/drkameleon/complete-hsk-vocabulary",
+      "license": "MIT",
+      "version": "2026 snapshot",
+      "notes": "HSK level of each word. Upstream lists: clem109/hsk-vocabulary (HSK 2.0) and elkmovie/hsk30 (HSK 3.0, GF0025-2021)."
+    },
+    {
+      "code": "HANYU-AI",
+      "title": "HanYu AI authored content",
+      "url": null,
+      "license": "Project licence",
+      "version": "Phase 3",
+      "notes": "Uzbek translations and explanations written for this course. Status DRAFT until reviewed by a qualified teacher."
+    }
+  ],
+  "lessons": [
+    "01-pinyin-intro.json",
+    "02-tones.json",
+    "03-initials.json",
+    "04-finals.json",
+    "05-tone-changes.json",
+    "06-greetings.json",
+    "07-introductions.json",
+    "08-numbers.json",
+    "09-dates.json",
+    "10-time.json",
+    "11-questions.json",
+    "12-sentence-structure.json"
+  ]
+}

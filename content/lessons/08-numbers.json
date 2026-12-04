@@ -1,0 +1,141 @@
+{
+  "code": "numbers",
+  "stage": "absolute-beginner",
+  "position": 8,
+  "kind": "VOCABULARY",
+  "titleUz": "Sonlar",
+  "titleZh": "数字",
+  "titlePinyin": "shùzì",
+  "summaryUz": "0 dan 99 gacha sonlarni, 二 va 两 farqini, hisob soʻzi 个 ni hamda «nechta?» deb soʻrashni oʻrganasiz.",
+  "estimatedMinutes": 18,
+  "prerequisites": ["tone-changes"],
+  "objectives": [
+    "0–99 sonlarini ayta olish va tushuna olish",
+    "Son + 个 + ot tuzilmasini qoʻllay olish",
+    "几 va 多少 bilan son haqida soʻray olish"
+  ],
+  "words": ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "百", "两", "个", "几", "多少", "岁"],
+  "sentences": [
+    { "key": "liang-ge-gege", "hanzi": "我有两个哥哥。", "pinyin": "Wǒ yǒu liǎng gè gēge.", "uz": "Mening ikkita akam bor." },
+    { "key": "ni-you-ji-ge-pengyou", "hanzi": "你有几个朋友？", "pinyin": "Nǐ yǒu jǐ gè péngyou?", "uz": "Nechta doʻsting bor?" },
+    { "key": "wo-ershi-sui", "hanzi": "我二十岁。", "pinyin": "Wǒ èrshí suì.", "uz": "Men yigirma yoshdaman." },
+    { "key": "ni-duo-da", "hanzi": "你多大？", "pinyin": "Nǐ duō dà?", "uz": "Necha yoshdasiz?" },
+    { "key": "duoshao-qian", "hanzi": "多少钱？", "pinyin": "Duōshao qián?", "uz": "Qancha turadi?" }
+  ],
+  "sections": [
+    { "kind": "WORDS", "titleUz": "0 dan 10 gacha", "words": ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十"] },
+    {
+      "kind": "TABLE",
+      "titleUz": "11 dan 99 gacha: oddiy qoʻshish va koʻpaytirish",
+      "columns": ["Son", "Xitoycha", "Mantiq"],
+      "rows": [
+        ["11", "十一 (shíyī)", "10 + 1"],
+        ["12", "十二 (shí'èr)", "10 + 2"],
+        ["20", "二十 (èrshí)", "2 × 10"],
+        ["30", "三十 (sānshí)", "3 × 10"],
+        ["35", "三十五 (sānshíwǔ)", "3 × 10 + 5"],
+        ["99", "九十九 (jiǔshíjiǔ)", "9 × 10 + 9"],
+        ["100", "一百 (yībǎi)", "1 × 100"]
+      ],
+      "captionUz": "Oʻzbek tilidagi kabi mantiqiy: avval oʻnliklar, keyin birliklar."
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "二 yoki 两?",
+      "bullets": [
+        "二 (èr) — sanashda va sonlar ichida: 二, 十二, 二十.",
+        "两 (liǎng) — hisob soʻzi oldida, «ikkita» maʼnosida: 两个哥哥 (liǎng gè gēge) — ikkita aka.",
+        "Notoʻgʻri: «二个哥哥»."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Hisob soʻzi 个",
+      "paragraphs": [
+        "Xitoy tilida son otga toʻgʻridan-toʻgʻri qoʻshilmaydi — orada hisob soʻzi turadi (oʻzbekchadagi «ikki nafar», «uch dona» kabi). Eng umumiy hisob soʻzi — 个 (gè): 三个学生 (sān gè xuésheng) — uchta talaba.",
+        "Boshqa hisob soʻzlarini keyingi bosqichlarda oʻrganasiz; ular aniq bilinmasa, 个 koʻp hollarda tushunarli boʻladi."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "«Nechta?» deb soʻrash",
+      "bullets": [
+        "几 (jǐ) — javob 10 dan kichik boʻlishi kutilganda, hisob soʻzi bilan: 你有几个朋友？",
+        "多少 (duōshao) — istalgan son uchun: 多少钱？ — «Qancha turadi?»",
+        "Yosh: 你多大？ — «Necha yoshdasiz?» Javob: 我二十岁 (wǒ èrshí suì). Yoshda 是 ishlatilmaydi."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Yana soʻzlar", "words": ["百", "两", "个", "几", "多少", "岁"] },
+    { "kind": "EXAMPLES", "titleUz": "Gaplar", "sentences": ["liang-ge-gege", "ni-you-ji-ge-pengyou", "ni-duo-da", "wo-ershi-sui", "duoshao-qian"] },
+    {
+      "kind": "TIP",
+      "titleUz": "Telefon raqamlari",
+      "text": "Telefon yoki xona raqamini raqamma-raqam aytganda 一 koʻpincha «yāo» deb aytiladi, chunki 七 (qī) bilan adashmasin."
+    }
+  ],
+  "practice": [
+    {
+      "type": "MATCHING", "topic": "NUMBERS", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Sonlarni juftlang.",
+      "pairs": [["三", "uch"], ["五", "besh"], ["八", "sakkiz"], ["十", "oʻn"]]
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "NUMBERS",
+      "questionUz": "Bu sonning pinyini qaysi?",
+      "hanzi": "六", "options": ["liù", "lù", "niù", "liǔ"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "NUMBERS", "optionsKind": "uz", "verifyMeaningOf": "七",
+      "questionUz": "Tinglang. Qaysi son aytildi?",
+      "speak": "七", "options": ["yetti", "bir", "oʻn", "toʻrt"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "NUMBERS",
+      "questionUz": "35 xitoychada qanday yoziladi?",
+      "options": ["三十五", "五十三", "三五", "三百五"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "NUMBERS",
+      "questionUz": "«Ikkita aka» qanday aytiladi?",
+      "options": ["两个哥哥", "二个哥哥", "两哥哥", "二哥哥"], "answer": 0,
+      "explanationUz": "Hisob soʻzi oldida 两 ishlatiladi va hisob soʻzi (个) tushib qolmaydi."
+    },
+    {
+      "type": "FILL_BLANK", "topic": "QUESTIONS",
+      "questionUz": "Boʻsh joyni toʻldiring: «Nechta doʻsting bor?»",
+      "sentence": "ni-you-ji-ge-pengyou", "blank": 2, "options": ["几", "两", "什么"]
+    }
+  ],
+  "assessment": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "NUMBERS",
+      "questionUz": "99 xitoychada qanday yoziladi?",
+      "options": ["九十九", "九九十", "十九九", "九百九"], "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "NUMBERS",
+      "questionUz": "Bu sonning pinyini qaysi?",
+      "hanzi": "四", "options": ["sì", "shì", "sǐ", "xì"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "NUMBERS", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi son aytildi?",
+      "speak": "九", "options": ["jiǔ", "qiǔ", "jiū", "xiǔ"], "answer": 0
+    },
+    {
+      "type": "SENTENCE_ORDER", "topic": "NUMBERS",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang: «Mening ikkita akam bor».",
+      "sentence": "liang-ge-gege"
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "QUESTIONS",
+      "questionUz": "Javob 10 dan kichik boʻlishi kutilganda odatda qaysi soʻroq soʻzi ishlatiladi?",
+      "options": ["几", "多少", "什么", "哪"], "answer": 0
+    },
+    {
+      "type": "TRANSLATION", "topic": "NUMBERS", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "wo-ershi-sui", "distractors": ["是", "两"]
+    }
+  ]
+}

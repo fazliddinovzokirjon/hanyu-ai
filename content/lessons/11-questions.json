@@ -1,0 +1,127 @@
+{
+  "code": "questions",
+  "stage": "absolute-beginner",
+  "position": 11,
+  "kind": "GRAMMAR",
+  "titleUz": "Oddiy savollar va javoblar",
+  "titleZh": "问题",
+  "titlePinyin": "wèntí",
+  "summaryUz": "吗 bilan ha/yoʻq savollari, soʻroq soʻzlari (谁, 什么, 哪里), 呢 bilan qisqa savol va 是不是 tuzilmasini oʻrganasiz.",
+  "estimatedMinutes": 18,
+  "prerequisites": ["introductions"],
+  "objectives": [
+    "Darak gapni 吗 bilan savolga aylantira olish",
+    "谁, 什么, 哪里 bilan savol tuza olish",
+    "呢 va 是不是 bilan savol bera olish va qisqa javob qaytara olish"
+  ],
+  "words": ["吗", "呢", "谁", "什么", "哪里", "几", "多少", "怎么样", "是不是", "这", "那", "在"],
+  "sentences": [
+    { "key": "q-student", "hanzi": "你是学生吗？", "pinyin": "Nǐ shì xuésheng ma?", "uz": "Siz talabamisiz?" },
+    { "key": "q-shi", "hanzi": "是，我是学生。", "pinyin": "Shì, wǒ shì xuésheng.", "uz": "Ha, men talabaman." },
+    { "key": "q-bu-shi", "hanzi": "不是，我是老师。", "pinyin": "Bù shì, wǒ shì lǎoshī.", "uz": "Yoʻq, men oʻqituvchiman." },
+    { "key": "ta-shi-shei", "hanzi": "他是谁？", "pinyin": "Tā shì shéi?", "uz": "U kim?" },
+    { "key": "zhe-shi-shenme", "hanzi": "这是什么？", "pinyin": "Zhè shì shénme?", "uz": "Bu nima?" },
+    { "key": "ni-qu-nali", "hanzi": "你去哪里？", "pinyin": "Nǐ qù nǎlǐ?", "uz": "Qayerga ketyapsiz?" },
+    { "key": "ni-zai-nali", "hanzi": "你在哪里？", "pinyin": "Nǐ zài nǎlǐ?", "uz": "Qayerdasiz?" },
+    { "key": "ni-ne", "hanzi": "我很好，你呢？", "pinyin": "Wǒ hěn hǎo, nǐ ne?", "uz": "Men yaxshiman, oʻzingiz-chi?" },
+    { "key": "shi-bu-shi-zhongguoren", "hanzi": "你是不是中国人？", "pinyin": "Nǐ shì bù shì Zhōngguórén?", "uz": "Siz xitoyliksizmi, yoʻqmi?" },
+    { "key": "ni-zenmeyang", "hanzi": "你怎么样？", "pinyin": "Nǐ zěnmeyàng?", "uz": "Ahvolingiz qanday?" },
+    { "key": "na-shi-ni-de-shu", "hanzi": "那是你的书吗？", "pinyin": "Nà shì nǐ de shū ma?", "uz": "Anavi sening kitobingmi?" }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "吗 — ha/yoʻq savoli",
+      "paragraphs": [
+        "Darak gap oxiriga 吗 (ma) qoʻyilsa, «-mi?» savoli hosil boʻladi. Soʻz tartibi oʻzgarmaydi: 你是学生 → 你是学生吗？",
+        "Javobda «ha» uchun alohida soʻz yoʻq — feʼl takrorlanadi: 是 (shì) — «ha, shunday». Inkor: 不是 (bù shì) — «yoʻq»."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Soʻroq soʻzlari oʻz joyida qoladi",
+      "paragraphs": [
+        "Xitoy tilida, xuddi oʻzbek tilidagi kabi, soʻroq soʻzi javob turadigan joyda qoladi: 他是谁 (tā shì shéi)? — «U kim?»; 这是什么 (zhè shì shénme)? — «Bu nima?»; 你去哪里 (nǐ qù nǎlǐ)? — «Qayerga ketyapsiz?»",
+        "Muhim: soʻroq soʻzi bor gapga 吗 qoʻshilmaydi. «你叫什么名字吗？» — notoʻgʻri."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "呢, 是不是, 怎么样",
+      "bullets": [
+        "呢 (ne) — «…-chi?»: 我很好，你呢？ — «Men yaxshiman, oʻzingiz-chi?»",
+        "Tasdiq + inkor = savol: 你是不是中国人？ — «Siz xitoyliksizmi, yoʻqmi?» Bunday gapga ham 吗 qoʻshilmaydi.",
+        "怎么样 (zěnmeyàng) — «qanday?»: 你怎么样？ — «Ahvolingiz qanday?»"
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Soʻroq soʻzlari", "words": ["吗", "呢", "谁", "什么", "哪里", "几", "多少", "怎么样", "是不是"] },
+    { "kind": "WORDS", "titleUz": "Yana soʻzlar", "words": ["这", "那", "在"] },
+    { "kind": "EXAMPLES", "titleUz": "Savol va javoblar", "sentences": ["q-student", "q-shi", "q-bu-shi", "ta-shi-shei", "zhe-shi-shenme", "ni-qu-nali", "ni-zai-nali", "ni-ne", "shi-bu-shi-zhongguoren", "ni-zenmeyang", "na-shi-ni-de-shu"] }
+  ],
+  "practice": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "QUESTIONS",
+      "questionUz": "«他是老师。» gapini savolga aylantiring.",
+      "options": ["他是老师吗？", "吗他是老师？", "他吗是老师？", "他是吗老师？"], "answer": 0
+    },
+    {
+      "type": "FILL_BLANK", "topic": "QUESTIONS",
+      "questionUz": "Boʻsh joyni toʻldiring: «U kim?»",
+      "sentence": "ta-shi-shei", "blank": 2, "options": ["谁", "吗", "呢"]
+    },
+    {
+      "type": "MATCHING", "topic": "QUESTIONS", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Soʻroq soʻzlarini maʼnosi bilan juftlang.",
+      "pairs": [["什么", "nima"], ["谁", "kim"], ["哪里", "qayer"], ["几", "necha"]]
+    },
+    {
+      "type": "TRANSLATION", "topic": "QUESTIONS", "direction": "ZH_UZ",
+      "questionUz": "Gapni tarjima qiling.",
+      "sentence": "ni-ne",
+      "options": ["Men yaxshiman, oʻzingiz-chi?", "Men yaxshiman, rahmat.", "Siz yaxshimisiz?", "Ahvolingiz qanday?"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "QUESTIONS", "optionsKind": "hanzi",
+      "questionUz": "Tinglang. Qaysi savol berildi?",
+      "speak": "这是什么", "options": ["这是什么？", "他是谁？", "你去哪里？"], "answer": 0
+    },
+    {
+      "type": "SENTENCE_ORDER", "topic": "QUESTIONS",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang: «Qayerga ketyapsiz?»",
+      "sentence": "ni-qu-nali"
+    }
+  ],
+  "assessment": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "QUESTIONS",
+      "questionUz": "Qaysi gap notoʻgʻri?",
+      "options": ["你叫什么名字吗？", "你叫什么名字？", "你是学生吗？", "你呢？"], "answer": 0,
+      "explanationUz": "Soʻroq soʻzi (什么) bor gapga 吗 qoʻshilmaydi."
+    },
+    {
+      "type": "FILL_BLANK", "topic": "QUESTIONS",
+      "questionUz": "Boʻsh joyni toʻldiring: «Men yaxshiman, oʻzingiz-chi?»",
+      "sentence": "ni-ne", "blank": 4, "options": ["呢", "吗", "什么"]
+    },
+    {
+      "type": "TRANSLATION", "topic": "QUESTIONS", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "q-student", "distractors": ["呢", "谁"]
+    },
+    {
+      "type": "SENTENCE_ORDER", "topic": "QUESTIONS",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang: «Siz xitoyliksizmi, yoʻqmi?»",
+      "sentence": "shi-bu-shi-zhongguoren"
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "QUESTIONS",
+      "questionUz": "«U kim?» xitoychada qanday?",
+      "options": ["他是谁？", "他是什么？", "他在哪里？", "他怎么样？"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "QUESTIONS", "optionsKind": "hanzi",
+      "questionUz": "Tinglang. Qaysi savol berildi?",
+      "speak": "你在哪里", "options": ["你在哪里？", "你去哪里？", "你是谁？"], "answer": 0
+    }
+  ]
+}

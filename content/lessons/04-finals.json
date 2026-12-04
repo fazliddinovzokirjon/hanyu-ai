@@ -1,0 +1,135 @@
+{
+  "code": "finals",
+  "stage": "absolute-beginner",
+  "position": 4,
+  "kind": "PRONUNCIATION",
+  "titleUz": "Oxirgi qismlar",
+  "titleZh": "韵母",
+  "titlePinyin": "yùnmǔ",
+  "summaryUz": "Oddiy unlilar, qoʻshma unlilar va burun tovushi bilan tugaydigan oxirgi qismlarni hamda pinyinning yozuv qoidalarini oʻrganasiz.",
+  "estimatedMinutes": 20,
+  "prerequisites": ["initials"],
+  "objectives": [
+    "Oltita oddiy unli (a, o, e, i, u, ü) ni toʻgʻri talaffuz qila olish",
+    "-n va -ng bilan tugaydigan boʻgʻinlarni farqlay olish",
+    "y, w va ü ning yozilish qoidalarini qoʻllay olish"
+  ],
+  "words": ["爱", "北京", "有", "女", "月", "鱼", "说", "谁"],
+  "sentences": [
+    { "key": "ta-you-shu", "hanzi": "他有书。", "pinyin": "Tā yǒu shū.", "uz": "Uning kitobi bor." },
+    { "key": "wo-shuo-hanyu", "hanzi": "我说汉语。", "pinyin": "Wǒ shuō Hànyǔ.", "uz": "Men xitoycha gapiraman." }
+  ],
+  "sections": [
+    {
+      "kind": "TABLE",
+      "titleUz": "Oltita oddiy unli",
+      "columns": ["Pinyin", "Qanday aytiladi"],
+      "rows": [
+        ["a", "Oʻzbekcha «a», ogʻiz keng ochiladi"],
+        ["o", "Lablar yumaloq «o» (koʻpincha bo, po, mo, fo boʻgʻinlarida)"],
+        ["e", "Oʻzbek tilida yoʻq: lablarni yumaloqlamasdan, til orqasini koʻtarib «o» aytishga harakat qiling"],
+        ["i", "Oʻzbekcha «i», lablar tabassum holatida"],
+        ["u", "Oʻzbekcha «u», lablar oldinga choʻzilgan"],
+        ["ü", "Lablarni «u» holatida tutib, «i» deyish. Bu bitta tovush, «yu» emas"]
+      ]
+    },
+    {
+      "kind": "TABLE",
+      "titleUz": "Qoʻshma va burun tovushli oxirgi qismlar",
+      "columns": ["Guruh", "Oxirgi qismlar", "Izoh"],
+      "rows": [
+        ["Qoʻshma unlilar", "ai, ei, ao, ou", "ai ≈ «ay», ei ≈ «ey», ao ≈ «au», ou ≈ «ou»"],
+        ["-n bilan", "an, en, in, un, ün", "Til uchi yuqori tishlar ortiga tegib tugaydi"],
+        ["-ng bilan", "ang, eng, ing, ong", "Til orqasi bilan, «tong» soʻzidagi «ng» kabi"],
+        ["i- bilan", "ia, ie, iao, iu, ian, iang, iong", "ian «yen» ga yaqin aytiladi"],
+        ["u- bilan", "ua, uo, uai, ui, uan, uang", "ui aslida «uei» qisqartmasi"],
+        ["ü- bilan", "üe, üan", "j, q, x, y dan keyin u shaklida yoziladi"]
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Yozuv qoidalari",
+      "bullets": [
+        "Bosh tovushsiz boʻgʻinda i → y, u → w, ü → yu bilan yoziladi: 鱼 (yú), 月 (yuè).",
+        "j, q, x va y dan keyin ü ustidagi ikki nuqta yozilmaydi: 去 (qù), 学生 (xuésheng) — bu yerda u aslida ü.",
+        "n va l dan keyin nuqtalar saqlanadi, aks holda boshqa boʻgʻin boʻladi: 女 (nǚ).",
+        "iu, ui, un — qisqartirilgan yozuv: 六 (liù) aslida liou deb aytiladi.",
+        "zi, ci, si, zhi, chi, shi, ri boʻgʻinlaridagi i oddiy «i» emas: til bosh tovush holatida qoladi va ovoz choʻziladi — 字 (zì), 是 (shì)."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Dars soʻzlari", "words": ["爱", "北京", "有", "女", "月", "鱼", "说", "谁"] },
+    { "kind": "EXAMPLES", "titleUz": "Gaplar", "sentences": ["wo-ai-mama", "ta-you-shu", "wo-shuo-hanyu"] },
+    {
+      "kind": "TIP",
+      "titleUz": "Maslahat",
+      "text": "-n va -ng farqi maʼnoni oʻzgartiradi. Soʻz oxirida til uchi qayerda turganini kuzating: -n da oldinda, -ng da esa til orqasi koʻtariladi."
+    }
+  ],
+  "practice": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "FINALS",
+      "questionUz": "Pinyindagi ü qanday aytiladi?",
+      "options": ["Lablar «u» holatida, til «i» holatida — bitta tovush", "«yu» — ikkita tovush", "Oddiy «u»", "Oddiy «i»"],
+      "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "FINALS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "鱼", "options": ["yú", "wú", "yí", "yóu"], "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "FINALS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "月", "options": ["yuè", "yè", "wèi", "yào"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "FINALS",
+      "questionUz": "xué boʻgʻinidagi u harfi aslida qaysi tovush?",
+      "options": ["ü", "u", "o", "i"], "answer": 0,
+      "explanationUz": "j, q, x dan keyin ü ning nuqtalari yozilmaydi."
+    },
+    {
+      "type": "LISTENING", "topic": "FINALS", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi boʻgʻin aytildi?",
+      "speak": "女", "options": ["nǚ", "nǔ", "lǚ", "nǐ"], "answer": 0
+    },
+    {
+      "type": "MATCHING", "topic": "VOCABULARY", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Soʻzlarni maʼnosi bilan juftlang.",
+      "pairs": [["爱", "sevmoq"], ["有", "bor; ega boʻlmoq"], ["说", "gapirmoq, aytmoq"], ["鱼", "baliq"]]
+    }
+  ],
+  "assessment": [
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "FINALS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "说", "options": ["shuō", "shōu", "suō", "shū"], "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "FINALS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "有", "options": ["yǒu", "yǎo", "wǒ", "yǔ"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "FINALS",
+      "questionUz": "«oy» maʼnosidagi soʻzning toʻgʻri yozilishi qaysi?",
+      "options": ["yuè", "üè", "yüè", "iuè"], "answer": 0,
+      "explanationUz": "Bosh tovushsiz ü → yu, nuqtalar esa yozilmaydi: yuè."
+    },
+    {
+      "type": "LISTENING", "topic": "FINALS", "optionsKind": "pinyin",
+      "questionUz": "Tinglang. Qaysi soʻz aytildi?",
+      "speak": "北京", "options": ["Běijīng", "Bèijǐng", "Běijìng", "Bēijīng"], "answer": 0
+    },
+    {
+      "type": "MATCHING", "topic": "FINALS", "rightKind": "pinyin",
+      "questionUz": "Soʻzni pinyini bilan juftlang.",
+      "pairs": [["爱", "ài"], ["女", "nǚ"], ["月", "yuè"], ["谁", "shéi"]]
+    },
+    {
+      "type": "TRANSLATION", "topic": "SENTENCE_STRUCTURE", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "wo-shuo-hanyu", "distractors": ["你", "有"]
+    }
+  ]
+}

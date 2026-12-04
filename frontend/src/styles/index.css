@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens (RGB triplets for Tailwind alpha support). */
+:root {
+  color-scheme: light;
+  --bg: 251 248 244;
+  --surface: 255 255 255;
+  --surface-2: 245 240 233;
+  --border: 230 223 213;
+  --fg: 28 25 22;
+  --muted: 110 102 94;
+  --brand: 200 49 47;
+  --brand-fg: 255 250 242;
+  --jade: 22 128 102;
+  --warn: 180 110 10;
+  /* Tone colours (used consistently for pinyin tone marks across the app). */
+  --tone1: 37 99 235;
+  --tone2: 22 128 61;
+  --tone3: 176 105 0;
+  --tone4: 200 49 47;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: 22 19 15;
+    --surface: 33 29 25;
+    --surface-2: 44 39 34;
+    --border: 60 54 47;
+    --fg: 242 237 230;
+    --muted: 170 161 151;
+    --brand: 239 102 96;
+    --brand-fg: 28 12 10;
+    --jade: 72 196 160;
+    --warn: 235 170 70;
+    --tone1: 110 160 255;
+    --tone2: 90 205 130;
+    --tone3: 240 180 70;
+    --tone4: 245 115 110;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: 22 19 15;
+  --surface: 33 29 25;
+  --surface-2: 44 39 34;
+  --border: 60 54 47;
+  --fg: 242 237 230;
+  --muted: 170 161 151;
+  --brand: 239 102 96;
+  --brand-fg: 28 12 10;
+  --jade: 72 196 160;
+  --warn: 235 170 70;
+  --tone1: 110 160 255;
+  --tone2: 90 205 130;
+  --tone3: 240 180 70;
+  --tone4: 245 115 110;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-bg text-fg font-sans antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--brand));
+  outline-offset: 2px;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-in {
+    animation: fade-up 240ms ease-out both;
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

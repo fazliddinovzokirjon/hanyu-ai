@@ -1,0 +1,130 @@
+{
+  "code": "greetings",
+  "stage": "absolute-beginner",
+  "position": 6,
+  "kind": "DIALOGUE",
+  "titleUz": "Salomlashish va xushmuomalalik",
+  "titleZh": "问候",
+  "titlePinyin": "wènhòu",
+  "summaryUz": "Salomlashish, rahmat aytish, kechirim soʻrash va xayrlashishni hamda qachon qaysi iborani ishlatishni oʻrganasiz.",
+  "estimatedMinutes": 15,
+  "prerequisites": ["tone-changes"],
+  "objectives": [
+    "Vaziyatga mos salomlasha olish (你好, 您好, 老师好)",
+    "Rahmat va kechirimga toʻgʻri javob bera olish",
+    "Xayrlasha olish"
+  ],
+  "words": ["你好", "您", "您好", "你们", "早上好", "老师", "再见", "谢谢", "不客气", "对不起", "没关系"],
+  "sentences": [
+    { "key": "nin-hao", "hanzi": "您好！", "pinyin": "Nín hǎo!", "uz": "Assalomu alaykum!" },
+    { "key": "laoshi-hao", "hanzi": "老师好！", "pinyin": "Lǎoshī hǎo!", "uz": "Assalomu alaykum, ustoz!" },
+    { "key": "nimen-hao", "hanzi": "你们好！", "pinyin": "Nǐmen hǎo!", "uz": "Hammaga salom!" },
+    { "key": "zaoshang-hao", "hanzi": "早上好！", "pinyin": "Zǎoshang hǎo!", "uz": "Xayrli tong!" },
+    { "key": "xiexie-ni", "hanzi": "谢谢你！", "pinyin": "Xièxie nǐ!", "uz": "Senga rahmat!" },
+    { "key": "bu-keqi", "hanzi": "不客气。", "pinyin": "Bù kèqi.", "uz": "Arzimaydi." },
+    { "key": "duibuqi", "hanzi": "对不起！", "pinyin": "Duìbuqǐ!", "uz": "Kechirasiz!" },
+    { "key": "meiguanxi", "hanzi": "没关系。", "pinyin": "Méi guānxi.", "uz": "Hechqisi yoʻq." },
+    { "key": "zaijian", "hanzi": "再见！", "pinyin": "Zàijiàn!", "uz": "Xayr!" },
+    { "key": "mingtian-jian", "hanzi": "明天见！", "pinyin": "Míngtiān jiàn!", "uz": "Ertagacha!" }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Kim bilan qanday salomlashiladi?",
+      "bullets": [
+        "你好 (nǐ hǎo) — eng umumiy salom; tengdoshlar va notanish odamlar bilan.",
+        "您好 (nín hǎo) — hurmat bilan: kattalar, mijozlar, rasmiy vaziyatlarda. 您 — «Siz» ning hurmat shakli.",
+        "你们好 (nǐmen hǎo) — bir guruh odamlarga.",
+        "老师好 (lǎoshī hǎo) — oʻquvchilar oʻqituvchiga shunday salom beradi: kasb yoki unvon + 好.",
+        "早上好 (zǎoshang hǎo) — ertalab."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Rahmat va kechirim",
+      "paragraphs": [
+        "谢谢 (xièxie) — rahmat. Javobi: 不客气 (bù kèqi) — «arzimaydi».",
+        "对不起 (duìbuqǐ) — kechirasiz. Javobi: 没关系 (méi guānxi) — «hechqisi yoʻq»."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "Xayrlashish",
+      "paragraphs": [
+        "再见 (zàijiàn) — xayr, koʻrishguncha. Ertaga uchrashadigan boʻlsangiz: 明天见 (míngtiān jiàn) — «ertagacha»."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Dars soʻzlari", "words": ["你好", "您", "您好", "你们", "早上好", "老师", "再见", "谢谢", "不客气", "对不起", "没关系"] },
+    { "kind": "EXAMPLES", "titleUz": "Iboralar", "sentences": ["nin-hao", "laoshi-hao", "nimen-hao", "zaoshang-hao", "xiexie-ni", "bu-keqi", "duibuqi", "meiguanxi", "zaijian", "mingtian-jian"] },
+    {
+      "kind": "TIP",
+      "titleUz": "Madaniyat",
+      "text": "Yaqin tanishlar orasida 你好 kam ishlatiladi — koʻpincha bir-birini ismi bilan chaqirib yoki vaziyat haqida soʻrab salomlashishadi. Notanish odamga esa 你好 yoki 您好 har doim mos."
+    }
+  ],
+  "practice": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "GREETINGS",
+      "questionUz": "Oʻqituvchingiz bilan qanday salomlashasiz?",
+      "options": ["老师好！", "你们好！", "再见！", "没关系。"], "answer": 0
+    },
+    {
+      "type": "MATCHING", "topic": "GREETINGS", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Iborani maʼnosi bilan juftlang.",
+      "pairs": [["谢谢", "rahmat"], ["再见", "xayr, koʻrishguncha"], ["对不起", "kechirasiz"], ["没关系", "hechqisi yoʻq"]]
+    },
+    {
+      "type": "LISTENING", "topic": "GREETINGS", "optionsKind": "uz", "verifyMeaningOf": "再见",
+      "questionUz": "Tinglang. Bu ibora nimani bildiradi?",
+      "speak": "再见", "options": ["xayr, koʻrishguncha", "rahmat", "salom", "kechirasiz"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "GREETINGS",
+      "questionUz": "Kimdir sizga «谢谢！» desa, qanday javob berasiz?",
+      "options": ["不客气。", "对不起！", "你好！", "早上好！"], "answer": 0
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "GREETINGS",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "谢谢", "options": ["xièxie", "xiēxie", "xièxiè", "shièshie"], "answer": 0
+    },
+    {
+      "type": "FILL_BLANK", "topic": "GREETINGS",
+      "questionUz": "Boʻsh joyni toʻldiring: «Senga rahmat!»",
+      "sentence": "xiexie-ni", "blank": 0, "options": ["谢谢", "再见", "对不起"]
+    }
+  ],
+  "assessment": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "GREETINGS",
+      "questionUz": "Avtobusda birovning oyogʻini bosib oldingiz. Nima deysiz?",
+      "options": ["对不起！", "谢谢你！", "不客气。", "早上好！"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "GREETINGS",
+      "questionUz": "«对不起！» ga eng mos javob qaysi?",
+      "options": ["没关系。", "不客气。", "再见！", "你们好！"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "GREETINGS", "optionsKind": "hanzi",
+      "questionUz": "Tinglang. Qaysi ibora aytildi?",
+      "speak": "您好", "options": ["您好", "你好", "你们好", "老师好"], "answer": 0
+    },
+    {
+      "type": "TRANSLATION", "topic": "GREETINGS", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "mingtian-jian", "distractors": ["再见"]
+    },
+    {
+      "type": "MATCHING", "topic": "GREETINGS", "rightKind": "pinyin",
+      "questionUz": "Iborani pinyini bilan juftlang.",
+      "pairs": [["你好", "nǐ hǎo"], ["再见", "zàijiàn"], ["谢谢", "xièxie"], ["对不起", "duìbuqǐ"]]
+    },
+    {
+      "type": "TRANSLATION", "topic": "GREETINGS", "direction": "ZH_UZ",
+      "questionUz": "Iborani tarjima qiling.",
+      "sentence": "zaoshang-hao",
+      "options": ["Xayrli tong!", "Xayrli kech!", "Xayr!", "Ertagacha!"], "answer": 0
+    }
+  ]
+}

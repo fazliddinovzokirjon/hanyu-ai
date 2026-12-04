@@ -1,0 +1,139 @@
+{
+  "code": "dates",
+  "stage": "absolute-beginner",
+  "position": 9,
+  "kind": "VOCABULARY",
+  "titleUz": "Sana va hafta kunlari",
+  "titleZh": "日期",
+  "titlePinyin": "rìqī",
+  "summaryUz": "Yil, oy, kun va hafta kunlarini aytishni, sanani soʻrashni va tugʻilgan kuningiz haqida gapirishni oʻrganasiz.",
+  "estimatedMinutes": 18,
+  "prerequisites": ["numbers"],
+  "objectives": [
+    "Sanani yil → oy → kun tartibida ayta olish",
+    "Hafta kunlarini bilish",
+    "«Bugun nechanchi sana?» va «Bugun qaysi kun?» deb soʻray olish"
+  ],
+  "words": ["年", "月", "号", "日", "星期", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期天", "星期日", "今天", "明天", "昨天", "生日", "的"],
+  "sentences": [
+    { "key": "jintian-ji-hao", "hanzi": "今天几号？", "pinyin": "Jīntiān jǐ hào?", "uz": "Bugun nechanchi sana?" },
+    { "key": "jintian-san-yue-wu-hao", "hanzi": "今天三月五号。", "pinyin": "Jīntiān sānyuè wǔ hào.", "uz": "Bugun 5-mart." },
+    { "key": "jintian-xingqi-ji", "hanzi": "今天星期几？", "pinyin": "Jīntiān xīngqī jǐ?", "uz": "Bugun haftaning qaysi kuni?" },
+    { "key": "jintian-xingqiwu", "hanzi": "今天星期五。", "pinyin": "Jīntiān xīngqīwǔ.", "uz": "Bugun juma." },
+    { "key": "mingtian-xingqiliu", "hanzi": "明天是星期六。", "pinyin": "Míngtiān shì xīngqīliù.", "uz": "Ertaga shanba." },
+    { "key": "zuotian-xingqitian", "hanzi": "昨天是星期天。", "pinyin": "Zuótiān shì xīngqītiān.", "uz": "Kecha yakshanba edi." },
+    { "key": "ni-de-shengri", "hanzi": "你的生日是几月几号？", "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?", "uz": "Tugʻilgan kuning qachon?" },
+    { "key": "wode-shengri", "hanzi": "我的生日是十月一号。", "pinyin": "Wǒ de shēngrì shì shíyuè yī hào.", "uz": "Mening tugʻilgan kunim 1-oktabr." }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Sana tartibi: kattadan kichikka",
+      "paragraphs": [
+        "Xitoy tilida sana yil → oy → kun tartibida aytiladi: 二〇二六年三月五号 (èr líng èr liù nián sānyuè wǔ hào) — 2026-yil 5-mart.",
+        "Yil raqamma-raqam oʻqiladi, oxiriga 年 (nián) qoʻshiladi. Oy — oy raqami + 月 (yuè). Kun — son + 号 (hào)."
+      ]
+    },
+    {
+      "kind": "TABLE",
+      "titleUz": "Oylar",
+      "columns": ["Oy", "Xitoycha"],
+      "rows": [
+        ["Yanvar", "一月 (yīyuè)"],
+        ["Mart", "三月 (sānyuè)"],
+        ["Oktabr", "十月 (shíyuè)"],
+        ["Dekabr", "十二月 (shí'èryuè)"]
+      ],
+      "captionUz": "Qolgan oylar ham shunday: oy raqami + 月. Masalan, iyun — oltinchi oy: 六 + 月."
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "号 va 日",
+      "paragraphs": [
+        "Oyning kunini ogʻzaki nutqda 号 (hào), yozma matnda koʻpincha 日 (rì) bilan aytiladi: 五号 = 五日 — beshinchi sana."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Hafta kunlari", "words": ["星期", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期天", "星期日"] },
+    {
+      "kind": "TEXT",
+      "titleUz": "Hafta kunlari mantiqi",
+      "paragraphs": [
+        "星期 (xīngqī) — hafta. Dushanbadan shanbagacha: 星期 + 1…6. Yakshanba — 星期天 yoki yozmada 星期日.",
+        "«Haftaning qaysi kuni?» — 星期几 (xīngqī jǐ)? Javobda 几 oʻrniga son qoʻyiladi."
+      ]
+    },
+    { "kind": "WORDS", "titleUz": "Yana soʻzlar", "words": ["年", "月", "号", "日", "今天", "明天", "昨天", "生日", "的"] },
+    { "kind": "EXAMPLES", "titleUz": "Gaplar", "sentences": ["jintian-ji-hao", "jintian-san-yue-wu-hao", "jintian-xingqi-ji", "jintian-xingqiwu", "mingtian-xingqiliu", "zuotian-xingqitian", "ni-de-shengri", "wode-shengri"] },
+    {
+      "kind": "TIP",
+      "titleUz": "是 ixtiyoriy",
+      "text": "Sana va hafta kunini aytganda 是 koʻpincha tushib qoladi: 今天星期五 va 今天是星期五 — ikkalasi ham toʻgʻri."
+    }
+  ],
+  "practice": [
+    {
+      "type": "MATCHING", "topic": "DATES", "rightKind": "uz", "verifyMeanings": true,
+      "questionUz": "Hafta kunlarini juftlang.",
+      "pairs": [["星期一", "dushanba"], ["星期三", "chorshanba"], ["星期五", "juma"], ["星期天", "yakshanba"]]
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "DATES",
+      "questionUz": "«2026-yil 5-mart» xitoychada qanday tartibda aytiladi?",
+      "options": ["二〇二六年三月五号", "五号三月二〇二六年", "三月五号二〇二六年", "二〇二六年五号三月"], "answer": 0
+    },
+    {
+      "type": "LISTENING", "topic": "DATES", "optionsKind": "uz", "verifyMeaningOf": "明天",
+      "questionUz": "Tinglang. Bu soʻz nimani bildiradi?",
+      "speak": "明天", "options": ["ertaga", "bugun", "kecha", "hafta"], "answer": 0
+    },
+    {
+      "type": "FILL_BLANK", "topic": "DATES",
+      "questionUz": "Boʻsh joyni toʻldiring: «Bugun nechanchi sana?»",
+      "sentence": "jintian-ji-hao", "blank": 2, "options": ["号", "月", "年"]
+    },
+    {
+      "type": "PINYIN_RECOGNITION", "topic": "DATES",
+      "questionUz": "Bu soʻzning pinyini qaysi?",
+      "hanzi": "星期", "options": ["xīngqī", "xīngqí", "xíngqī", "xìngqì"], "answer": 0
+    },
+    {
+      "type": "TRANSLATION", "topic": "DATES", "direction": "ZH_UZ",
+      "questionUz": "Gapni tarjima qiling.",
+      "sentence": "jintian-xingqiwu",
+      "options": ["Bugun juma.", "Ertaga juma.", "Bugun shanba.", "Kecha juma edi."], "answer": 0
+    }
+  ],
+  "assessment": [
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "DATES", "verifyMeaningOf": "星期四",
+      "questionUz": "Bu qaysi kun?",
+      "hanzi": "星期四", "showPinyin": true,
+      "options": ["payshanba", "seshanba", "juma", "chorshanba"], "answer": 0
+    },
+    {
+      "type": "SENTENCE_ORDER", "topic": "DATES",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang: «Ertaga shanba».",
+      "sentence": "mingtian-xingqiliu"
+    },
+    {
+      "type": "FILL_BLANK", "topic": "QUESTIONS",
+      "questionUz": "Boʻsh joyni toʻldiring: «Bugun haftaning qaysi kuni?»",
+      "sentence": "jintian-xingqi-ji", "blank": 2, "options": ["几", "什么", "多少"]
+    },
+    {
+      "type": "LISTENING", "topic": "DATES", "optionsKind": "hanzi",
+      "questionUz": "Tinglang. Qaysi soʻz aytildi?",
+      "speak": "昨天", "options": ["昨天", "今天", "明天"], "answer": 0
+    },
+    {
+      "type": "MULTIPLE_CHOICE", "topic": "DATES",
+      "questionUz": "Oyning kuni ogʻzaki nutqda qaysi soʻz bilan aytiladi?",
+      "options": ["号", "年", "星期", "月"], "answer": 0
+    },
+    {
+      "type": "TRANSLATION", "topic": "DATES", "direction": "UZ_ZH",
+      "questionUz": "Xitoychaga tarjima qiling.",
+      "sentence": "wode-shengri", "distractors": ["星期"]
+    }
+  ]
+}

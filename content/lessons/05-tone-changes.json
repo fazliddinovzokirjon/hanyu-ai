@@ -1,0 +1,322 @@
+{
+  "code": "tone-changes",
+  "stage": "absolute-beginner",
+  "position": 5,
+  "kind": "TONES",
+  "titleUz": "Ohang oʻzgarishlari va talaffuz",
+  "titleZh": "变调",
+  "titlePinyin": "biàndiào",
+  "summaryUz": "Nutqda ohanglar qanday oʻzgarishini oʻrganasiz: ikki 3-ohang ketma-ket kelganda, hamda 不 va 一 soʻzlarining ohangi.",
+  "estimatedMinutes": 15,
+  "prerequisites": [
+    "finals"
+  ],
+  "objectives": [
+    "Ikki 3-ohang qoidasini qoʻllay olish (你好 → «ní hǎo»)",
+    "不 va 一 ning ohangi qachon oʻzgarishini bilish",
+    "Lugʻatdagi yozuv va haqiqiy talaffuz farqini tushunish"
+  ],
+  "words": [
+    "你好",
+    "不",
+    "一",
+    "很",
+    "水果",
+    "不对",
+    "不是"
+  ],
+  "sentences": [
+    {
+      "key": "ni-hao",
+      "hanzi": "你好！",
+      "pinyin": "Nǐ hǎo!",
+      "uz": "Salom!"
+    },
+    {
+      "key": "wo-hen-hao",
+      "hanzi": "我很好。",
+      "pinyin": "Wǒ hěn hǎo.",
+      "uz": "Men yaxshiman."
+    },
+    {
+      "key": "zhe-bu-shi-cha",
+      "hanzi": "这不是茶。",
+      "pinyin": "Zhè bù shì chá.",
+      "uz": "Bu choy emas."
+    },
+    {
+      "key": "wo-you-yi-ge-pengyou",
+      "hanzi": "我有一个朋友。",
+      "pinyin": "Wǒ yǒu yī gè péngyou.",
+      "uz": "Mening bitta doʻstim bor."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "TEXT",
+      "titleUz": "Muhim: yozuv va talaffuz",
+      "paragraphs": [
+        "Bu kursda pinyin lugʻatdagi asl ohang bilan yoziladi. Nutqda esa baʼzi ohanglar qoʻshni boʻgʻin taʼsirida oʻzgaradi. Bu oʻzgarishlar qatʼiy qoidalarga boʻysunadi — ularni bilsangiz, yozuvga qarab toʻgʻri talaffuz qilasiz."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "1-qoida: ikki 3-ohang ketma-ket",
+      "paragraphs": [
+        "Ikkita 3-ohangli boʻgʻin ketma-ket kelsa, birinchisi 2-ohangdek aytiladi: 你好 (nǐ hǎo) — «ní hǎo» deb aytiladi; 水果 (shuǐguǒ) — «shuíguǒ».",
+        "3-ohangdan keyin boshqa ohang kelsa, 3-ohangning faqat past qismi aytiladi, ovoz qayta koʻtarilmaydi: 我喝茶 (wǒ hē chá)."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "2-qoida: 不 (bù)",
+      "paragraphs": [
+        "不 odatda 4-ohangda aytiladi. Lekin 4-ohangli boʻgʻin oldidan 2-ohangga oʻtadi: 不是 (bù shì) — «bú shì», 不对 (bù duì) — «bú duì»."
+      ]
+    },
+    {
+      "kind": "TEXT",
+      "titleUz": "3-qoida: 一 (yī)",
+      "bullets": [
+        "Yakka holda, sanashda va son oxirida 1-ohangda qoladi: 一 (yī), 十一 (shíyī).",
+        "4-ohangli boʻgʻin oldidan 2-ohangga oʻtadi: 一个 (yī gè) — «yí gè».",
+        "1-, 2- yoki 3-ohangli boʻgʻin oldidan 4-ohangga oʻtadi: 一天 (yī tiān) — «yì tiān»."
+      ]
+    },
+    {
+      "kind": "TABLE",
+      "titleUz": "Qisqacha",
+      "columns": [
+        "Qoida",
+        "Yozilishi",
+        "Aytilishi"
+      ],
+      "rows": [
+        [
+          "3-ohang + 3-ohang",
+          "nǐ hǎo",
+          "ní hǎo"
+        ],
+        [
+          "不 + 4-ohang",
+          "bù shì",
+          "bú shì"
+        ],
+        [
+          "一 + 4-ohang",
+          "yī gè",
+          "yí gè"
+        ],
+        [
+          "一 + 1/2/3-ohang",
+          "yī tiān",
+          "yì tiān"
+        ]
+      ]
+    },
+    {
+      "kind": "WORDS",
+      "titleUz": "Dars soʻzlari",
+      "words": [
+        "你好",
+        "不",
+        "一",
+        "很",
+        "水果",
+        "不对",
+        "不是"
+      ]
+    },
+    {
+      "kind": "EXAMPLES",
+      "titleUz": "Gaplar",
+      "sentences": [
+        "ni-hao",
+        "wo-hen-hao",
+        "zhe-bu-shi-cha",
+        "wo-you-yi-ge-pengyou"
+      ]
+    },
+    {
+      "kind": "TIP",
+      "titleUz": "Eslatma",
+      "text": "Baʼzi darslik va ilovalar pinyinni oʻzgargan ohang bilan yozadi (masalan, «bú shì»). Ikkalasi ham uchraydi; muhimi — qoidani bilish."
+    }
+  ],
+  "practice": [
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "TONE_CHANGES",
+      "questionUz": "你好 qanday aytiladi?",
+      "options": [
+        "ní hǎo",
+        "nǐ hǎo (ikkalasi ham toʻliq 3-ohang)",
+        "nì hǎo",
+        "nǐ hào"
+      ],
+      "answer": 0,
+      "explanationUz": "Ikki 3-ohang ketma-ket kelganda birinchisi 2-ohangga oʻtadi.",
+      "verifySpoken": {
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo"
+      }
+    },
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "TONE_CHANGES",
+      "questionUz": "不是 qanday aytiladi?",
+      "options": [
+        "bú shì",
+        "bù shì",
+        "bū shì",
+        "bǔ shì"
+      ],
+      "answer": 0,
+      "explanationUz": "不 4-ohangli 是 oldidan 2-ohangga oʻtadi.",
+      "verifySpoken": {
+        "hanzi": "不是",
+        "pinyin": "bù shì"
+      }
+    },
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "TONE_CHANGES",
+      "questionUz": "一个 qanday aytiladi?",
+      "options": [
+        "yí gè",
+        "yì gè",
+        "yī gè",
+        "yǐ gè"
+      ],
+      "answer": 0,
+      "explanationUz": "一 4-ohangli 个 oldidan 2-ohangga oʻtadi.",
+      "verifySpoken": {
+        "hanzi": "一个",
+        "pinyin": "yī gè"
+      }
+    },
+    {
+      "type": "PINYIN_RECOGNITION",
+      "topic": "TONES",
+      "questionUz": "Lugʻatda bu soʻz qanday yoziladi?",
+      "hanzi": "水果",
+      "options": [
+        "shuǐguǒ",
+        "shuíguǒ",
+        "shuìguǒ",
+        "shuǐguò"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "LISTENING",
+      "topic": "GREETINGS",
+      "optionsKind": "uz",
+      "verifyMeaningOf": "你好",
+      "questionUz": "Tinglang. Bu soʻz nimani bildiradi?",
+      "speak": "你好",
+      "options": [
+        "salom",
+        "rahmat",
+        "xayr, koʻrishguncha",
+        "kechirasiz"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "FILL_BLANK",
+      "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Boʻsh joyni toʻldiring: «Bu choy emas».",
+      "sentence": "zhe-bu-shi-cha",
+      "blank": 1,
+      "options": [
+        "不",
+        "很",
+        "吗"
+      ]
+    }
+  ],
+  "assessment": [
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "TONE_CHANGES",
+      "questionUz": "一天 qanday aytiladi?",
+      "options": [
+        "yì tiān",
+        "yí tiān",
+        "yī tiān",
+        "yǐ tiān"
+      ],
+      "answer": 0,
+      "verifySpoken": {
+        "hanzi": "一天",
+        "pinyin": "yī tiān"
+      }
+    },
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "TONE_CHANGES",
+      "questionUz": "不对 qanday aytiladi?",
+      "options": [
+        "bú duì",
+        "bù duì",
+        "bū duì",
+        "bǔ duì"
+      ],
+      "answer": 0,
+      "verifySpoken": {
+        "hanzi": "不对",
+        "pinyin": "bù duì"
+      }
+    },
+    {
+      "type": "MULTIPLE_CHOICE",
+      "topic": "TONE_CHANGES",
+      "questionUz": "很好 qanday aytiladi?",
+      "options": [
+        "hén hǎo",
+        "hěn hǎo (ikkalasi ham toʻliq 3-ohang)",
+        "hèn hǎo",
+        "hēn hǎo"
+      ],
+      "answer": 0,
+      "verifySpoken": {
+        "hanzi": "很好",
+        "pinyin": "hěn hǎo"
+      }
+    },
+    {
+      "type": "PINYIN_RECOGNITION",
+      "topic": "TONES",
+      "questionUz": "Lugʻatda bu soʻz qanday yoziladi?",
+      "hanzi": "很",
+      "options": [
+        "hěn",
+        "hén",
+        "hèn",
+        "hēn"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "TRANSLATION",
+      "topic": "GREETINGS",
+      "direction": "ZH_UZ",
+      "questionUz": "Gapni tarjima qiling.",
+      "sentence": "wo-hen-hao",
+      "options": [
+        "Men yaxshiman.",
+        "Sen yaxshisan.",
+        "Salom!",
+        "Men juda xursandman."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "SENTENCE_ORDER",
+      "topic": "SENTENCE_STRUCTURE",
+      "questionUz": "Soʻzlarni toʻgʻri tartibda joylang: «Mening bitta doʻstim bor».",
+      "sentence": "wo-you-yi-ge-pengyou"
+    }
+  ]
+}
