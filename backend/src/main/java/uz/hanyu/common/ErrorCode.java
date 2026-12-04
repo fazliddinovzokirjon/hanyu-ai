@@ -31,5 +31,8 @@ public enum ErrorCode {
     ATTEMPT_NOT_COMPLETED,
     // Phase 4 — vocabulary and spaced repetition
     SESSION_CLOSED,
-    WORD_NOT_STARTED
+    WORD_NOT_STARTED,
+    // Phase 5 — pronunciation and tone trainer
+    DRILL_ITEM_INVALID,
+    DRILL_ITEM_EXPIRED
 }

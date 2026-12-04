@@ -11,8 +11,8 @@ manual check — not mocked.
 | 2 | Auth (register/login/refresh/logout), profile, settings, daily goal, rate limiting | ✅ Done (see report below) |
 | 3 | Lesson engine + verified content model, Stage 1 beginner course (12 lessons), progress | ✅ Done (see report below) |
 | 4 | Vocabulary mastery: flashcards, FSRS-6 spaced repetition, dictionary, statistics, streaks (131 verified words; growth to 300 continues with new content) | ✅ Done (see report below) |
-| 5 | Pinyin tables, tone lessons, tone quizzes, TTS | ⏳ Next (awaiting go-ahead) |
-| 6 | AI Tutor (provider abstraction, Anthropic provider, structured replies, usage metering) | ☐ |
+| 5 | Pinyin chart, tone trainer (4 listening drills, adaptive), tone statistics, voice selection (device TTS) | ✅ Done (see report below) |
+| 6 | AI Tutor (provider abstraction, Anthropic provider, structured replies, usage metering) | ⏳ Next (awaiting go-ahead) |
 | 7 | Speaking (STT + transparent feedback) and listening practice | ☐ |
 | 8 | Real-life simulations (3 in MVP → 15) | ☐ |
 | 9 | Analytics, weekly report, recommendations | ☐ |
@@ -264,3 +264,85 @@ manual check — not mocked.
   pipeline.
 * **The browser test simulates elapsed days by shifting stored timestamps.** Real multi-day scheduling is
   covered by the backend integration tests with a controllable clock.
+
+## Phase 5 report
+
+### Delivered
+* **Verified pronunciation data.** `content/tools/pronunciation.mjs` generates V8 from CC-CEDICT and the
+  HSK lists:
+  * 412 syllables;
+  * 793 syllable + tone examples (354 syllables with audio). Every example character has exactly one
+    dictionary reading, so the device voice says the intended tone;
+  * 120 two-syllable words covering all 20 tone combinations, without 一/不.
+  * `--check` fails if V8 is stale.
+* **Database** (new migrations only; V1–V6 are byte-identical): V7 adds the pinyin syllables, tone
+  examples, tone-pair words and tone-drill attempts; V8 is the generated seed.
+* **API:**
+  * public `/pinyin/chart` and `/pinyin/tone-pairs`;
+  * authenticated `/tones/drill`, `/tones/answers` and `/tones/stats`.
+* **Answers never reach the client.** Each question is an AES-256-GCM sealed token bound to the user. A
+  token is rejected when it is tampered with, belongs to someone else, is older than 24 h, or was already
+  answered.
+* **Four listening drills:**
+  * tone identification;
+  * minimal pairs (the distractor is picked from the learner's own confusions);
+  * the 20 tone pairs (with a third-tone sandhi explanation for 3+3);
+  * pinyin dictation of confusable sounds.
+  * Selection adapts towards weak tones and patterns.
+* **Statistics:**
+  * accuracy by tone, drill type and tone pair;
+  * a confusion matrix and weak tones;
+  * the minimal-pair milestone (≥ 80 % over the last 50, at least 30 answers).
+  * Answers count towards the daily streak.
+* **Frontend** (Uzbek, mobile-first), on the *Mashq* hub:
+  * *Pinyin jadvali*: a public, offline-capable initials × finals grid with search. Tapping a syllable
+    shows its four tones with tone colours, verified example, gloss, and normal and slow audio;
+  * *Ton mashqi*: choose a drill, 10 questions, auto-play and slow replay, server-graded feedback with
+    the character, pinyin and meaning, and a summary;
+  * *Ton statistikasi*;
+  * a voice picker for the device's Chinese voices.
+  * Without a Chinese voice the app says so and does not start listening drills.
+
+### Verification performed
+* **Backend: 121 tests, 0 failures** (12 new):
+  * tone-mark placement and confusable-syllable generation;
+  * the public chart (412 / 793, and no polyphonic example characters);
+  * all 20 pairs present;
+  * sign-in required for drills;
+  * no answer in any of the four drill types; the sealed token contains no plaintext;
+  * grading, a single answer per item, and streak activity;
+  * tampered, foreign, forged, expired and invalid-choice tokens are rejected;
+  * the 3-3 sandhi note;
+  * stats: confusion, pairs, milestone, and isolation between learners;
+  * adaptive weighting towards a weak tone.
+* **Frontend: 82 tests, 0 failures** (11 new):
+  * chart grid, verified audio, tones without an example getting no fake audio, search, the no-voice
+    message, and the voice choice being remembered;
+  * the trainer: spoken but not shown before answering, slow replay, server grading, no double answer,
+    summary, sandhi note, the no-voice state, and the expired-item message;
+  * the stats page, the milestone, and an empty state for new learners.
+  * Typecheck and the production build pass; the service worker also caches `/api/v1/pinyin`.
+* **Content tools:** 11 tests pass; `build.mjs --check` and `pronunciation.mjs --check` pass.
+* **Browser end-to-end** (Playwright, real backend and PostgreSQL, Pixel 7). Headless Chromium has no
+  Chinese voice, so a test-only stub records what would be spoken.
+  * The public chart has 412 syllables; 马 is spoken at 0.6×; no page-level horizontal scroll; search
+    works.
+  * Register, then complete a tone-ID set and a tone-pair set. Drill responses never contain answers.
+  * 20 attempts are stored and counted in today's activity.
+  * The stats page shows the confusion matrix and the 20-pair grid.
+  * The chart works offline from the saved copy.
+  * No console errors.
+  * Phase 2, 3 and 4 browser regressions pass.
+  * The dev database migrated from V6 to V8 with existing users intact.
+  * Screenshots: `docs/screenshots/phase5-*.png`.
+
+### Not yet done / known limitations
+* **Audio is device TTS only.** Quality depends on the device's voice, and some devices have none.
+  Recorded or neural (server) audio needs a chosen provider and API key, so it is deferred.
+* **The `speak` text is visible to a determined learner** (it is needed for TTS). Drills are practice,
+  not graded assessment.
+* **Not covered by the drills:** tone sandhi of 一/不 and neutral tones on single syllables. Spoken
+  production (the learner speaking) is Phase 7 (STT).
+* **The chart is a reference.** Uzbek explanations of initials and finals live in the Phase 3 pinyin
+  lessons and are not linked from each cell yet.
+

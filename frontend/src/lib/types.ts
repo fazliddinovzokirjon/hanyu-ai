@@ -505,3 +505,71 @@ export interface VocabStats {
   history: DayActivity[];
   streak: Streak;
 }
+
+// ---- Phase 5: pinyin chart and tone trainer ----------------------------------------------------
+
+export interface ToneExample {
+  tone: number;
+  pinyin: string;
+  hanzi: string;
+  glossEn: string;
+  hsk3Level?: number;
+}
+
+export interface PinyinSyllable {
+  syllable: string;
+  initial: string;
+  fin: string;
+  tones: ToneExample[];
+}
+
+export interface PinyinChart {
+  initials: string[];
+  finals: string[];
+  syllables: PinyinSyllable[];
+  examples: number;
+  source: string;
+}
+
+export type DrillType = 'TONE_ID' | 'MINIMAL_PAIR' | 'TONE_PAIR' | 'PINYIN_DICTATION';
+
+export interface DrillQuestion {
+  token: string;
+  type: DrillType;
+  speak: string;
+  options: { id: string; label: string }[];
+}
+
+export interface DrillSet {
+  type: DrillType;
+  questions: DrillQuestion[];
+  focus: Record<string, number>;
+}
+
+export interface DrillAnswer {
+  correct: boolean;
+  expected: string;
+  expectedLabel: string;
+  chosen: string;
+  hanzi?: string;
+  pinyin?: string;
+  glossEn?: string;
+  note?: string;
+}
+
+export interface Accuracy {
+  answers: number;
+  correct: number;
+  percent?: number;
+}
+
+export interface ToneStats {
+  overall: Accuracy;
+  byType: Record<DrillType, Accuracy>;
+  byTone: Record<string, Accuracy>;
+  confusion: Record<string, Record<string, number>>;
+  byPair: Record<string, Accuracy>;
+  minimalPairs: { reached: boolean; percent?: number; answers: number; required: number; targetPercent: number };
+  weakTones: string[];
+  today: string;
+}

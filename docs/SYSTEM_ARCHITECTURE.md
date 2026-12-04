@@ -180,6 +180,47 @@ GET  /srs/progress, /srs/stats, /srs/streak
 * **Streak.** A local day counts when the learner rated a card or answered/completed a lesson; the
   current streak survives until the end of today; longest streak kept.
 
+### 3.4 Pinyin chart & tone trainer (Phase 5)
+
+```
+GET  /pinyin/chart, /pinyin/tone-pairs             public reference data (cacheable, offline)
+GET  /tones/drill?type=…&count=1..20               questions: {token, speak, options}
+POST /tones/answers {token, choice, responseMs}    graded result
+GET  /tones/stats
+```
+
+* **Audio.** The device's Chinese voice (Web Speech API) reads the example **characters**, never pinyin
+  strings, because voices pronounce characters reliably. Every example character has exactly one
+  CC-CEDICT reading, so the voice says the intended syllable and tone. The learner can choose among the
+  device's Chinese voices (stored per device). Without a Chinese voice the chart still works, and
+  listening drills are not started, with an explanation; no score is faked.
+* **Sealed questions.** A question's answer and options are serialised into a `DrillItem` (item id, user
+  id, type, item, expected, options, issued at) and encrypted with AES-256-GCM. The key is
+  SHA-256("hanyu-ai/tone-drill-items/v1" ‖ JWT signing key), so there is no extra secret. The client gets
+  the opaque token, the hanzi to speak and the option labels.
+  * A tampered or foreign token is rejected with `400 DRILL_ITEM_INVALID`.
+  * A token older than 24 h is rejected with `400 DRILL_ITEM_EXPIRED`.
+  * A choice outside the options is rejected with `400 INVALID_ANSWER`.
+  * A second answer is rejected with `409 ALREADY_ANSWERED`, via `unique(user_id, item_id)`.
+  * The `speak` text is necessarily sent (the device must read it). A learner who can already read the
+    character can therefore infer the tone; drills are practice, not assessment.
+* **Drill types.**
+  * `TONE_ID`: one character, choose tone 1–4.
+  * `MINIMAL_PAIR`: two options, for example *mā / mǎ*. The distractor favours the learner's own
+    confusions and the classic 2↔3 and 1↔4 pairs.
+  * `TONE_PAIR`: a two-syllable word, choose its tone pattern among four. For 3-3 words the 2-3
+    distractor is never offered, and the result explains third-tone sandhi.
+  * `PINYIN_DICTATION`: same tone, confusable sounds (zh/z/j, ch/c/q, sh/s/x, j/q, z/c, b/p, d/t, g/k,
+    n/l, f/h, r/l; an/ang, en/eng, in/ing, ian/iang, uan/uang, u/ü, …). Only real syllables from the
+    inventory are offered.
+* **Adaptive selection.** Each tone (or tone pattern) gets the weight 1 + 4·(wrong+1)/(answers+2). Unseen
+  and weak items come up more often; the response reports the resulting focus shares.
+* **Statistics.** Accuracy overall, by drill type, by tone (`TONE_ID` + `MINIMAL_PAIR`) and by the 20
+  patterns; a 4×4 confusion matrix (heard → chosen); weak tones (≥ 5 answers, < 70 %).
+  * Minimal-pair milestone: at least 80 % over the last 50 minimal-pair answers, and at least 30
+    answers.
+  * Every answer also counts as `EXERCISE_ANSWER` activity, so it counts towards the streak.
+
 ### Error contract
 
 ```json

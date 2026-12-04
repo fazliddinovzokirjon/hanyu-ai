@@ -57,6 +57,25 @@ the HanYu AI team and have **not** yet been reviewed by a qualified Chinese teac
 with `uz_review_status = DRAFT`, and the app states this on every lesson. A reviewer sets
 `EXPERT_REVIEWED` through a new migration once a lesson has been checked.
 
+## Pinyin chart and tone-pair words (Phase 5)
+
+`tools/pronunciation.mjs` builds `V8__seed_pinyin_chart.sql` from `sources/cedict-pronunciation-extract.u8`
+and `sources/hsk-pronunciation-extract.json` (extracts of the same two sources):
+
+* **Syllables:** every standard syllable that occurs in CC-CEDICT (412), split into initial and final.
+* **Tone examples:** for each syllable + tone, the most basic HSK character (lowest HSK level, then
+  frequency) whose **only** CC-CEDICT reading is that syllable and tone. Polyphonic characters are
+  excluded, so a device voice reading the character produces exactly this sound. Glosses skip
+  variant, surname and cross-reference senses. 354 syllables have at least one example; tones without
+  one are shown without audio.
+* **Tone-pair words:** two-character HSK words (HSK 3.0 level ≤ 3) with a single reading, without 一/不,
+  up to six per combination. All 20 combinations (1–4 × 1–4 and neutral) are covered.
+
+```bash
+node content/tools/pronunciation.mjs --check
+node content/tools/pronunciation.mjs --refresh-sources --cedict cedict_1_0_ts_utf-8_mdbg.txt.gz --hsk complete.json
+```
+
 ## Audio
 
 No recorded audio is bundled. The app uses the device's built-in Chinese (zh-CN) voice; if the
@@ -69,3 +88,5 @@ device has none, listening exercises can be skipped without affecting the score.
   database are derived from it and are shared under the same licence.
 * `sources/hsk-extract.json` — from **Complete HSK Vocabulary** by Yanis Zafirópulos, MIT licence.
 * `sources/pinyin-syllables.txt` — list of syllables occurring in CC-CEDICT.
+* `sources/cedict-pronunciation-extract.u8`, `sources/hsk-pronunciation-extract.json` — further extracts of
+  the same sources (same licences) for the pinyin chart.

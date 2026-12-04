@@ -16,12 +16,15 @@ import { ReviewPage } from '../features/vocab/ReviewPage';
 import { VocabHubPage } from '../features/vocab/VocabHubPage';
 import { VocabStatsPage } from '../features/vocab/VocabStatsPage';
 import { WordPage } from '../features/vocab/WordPage';
+import { PinyinChartPage } from '../features/pronunciation/PinyinChartPage';
+import { ToneStatsPage } from '../features/pronunciation/ToneStatsPage';
+import { ToneTrainerPage } from '../features/pronunciation/ToneTrainerPage';
 import { TutorPage } from '../features/tutor/TutorPage';
 import { ProfilePage } from '../features/profile/ProfilePage';
 
 /**
- * Public: /learn (course + roadmap), /learn/lessons/:code (lesson content) and /practice/words
- * (dictionary) — readable offline once loaded; /login, /register.
+ * Public: /learn (course + roadmap), /learn/lessons/:code (lesson content), /practice/words
+ * (dictionary) and /practice/pinyin (pinyin chart) — readable offline once loaded; /login, /register.
  * Protected (RequireAuth): dashboard, lesson player, results, progress, practice, tutor, profile.
  */
 export const routes: RouteObject[] = [
@@ -45,6 +48,7 @@ export const routes: RouteObject[] = [
       // The dictionary is public, verified data: readable signed out and offline (progress shown when signed in).
       { path: 'practice/words', element: <DictionaryPage /> },
       { path: 'practice/words/:id', element: <WordPage /> },
+      { path: 'practice/pinyin', element: <PinyinChartPage /> },
       {
         element: <RequireAuth />,
         children: [
@@ -55,6 +59,8 @@ export const routes: RouteObject[] = [
           { path: 'practice', element: <VocabHubPage /> },
           { path: 'practice/review', element: <ReviewPage /> },
           { path: 'practice/stats', element: <VocabStatsPage /> },
+          { path: 'practice/tones', element: <ToneTrainerPage /> },
+          { path: 'practice/tones/stats', element: <ToneStatsPage /> },
           { path: 'tutor', element: <TutorPage /> },
           { path: 'profile', element: <ProfilePage /> },
         ],
