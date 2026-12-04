@@ -71,13 +71,23 @@ fails to generate if any Chinese string cannot be verified (see `content/README.
 Scoring uses only the **first** answer to each assessment exercise; skipped listening questions are
 excluded from the maximum. All progress rows cascade when the user is deleted.
 
-### 4. Spaced repetition (Phase 4)
+### 4. Vocabulary mastery & spaced repetition (Phase 4 — `V5__vocabulary_srs.sql`, `V6__seed_vocabulary_categories.sql`, implemented)
 
-| Table | Key columns |
-|---|---|
-| `flashcards` | `id uuid`, `user_id fk`, `vocabulary_id fk`, `direction` (`ZH_UZ`,`UZ_ZH`,`AUDIO_UZ`), unique(user, vocab, direction) |
-| `vocabulary_progress` | `flashcard_id pk/fk`, `state` (`NEW`,`LEARNING`,`REVIEW`,`RELEARNING`,`MASTERED`), `ease_factor numeric(4,2)`, `interval_days`, `repetitions`, `lapses`, `due_at`, `last_reviewed_at`; index (`user_id`,`due_at`) via flashcards |
-| `review_history` | `id uuid`, `flashcard_id fk`, `grade` (`AGAIN`,`HARD`,`GOOD`,`EASY` ↔ UI: *Qayta takrorlash*, *Qiyin*, *Esladim*, *Oson*), `response_ms`, `reviewed_at`, `client_event_id unique` (idempotent sync) |
+The existing 131 `vocabulary` rows are reused; V5 only **adds** columns and V6 only **updates** rows
+by their natural key (`hanzi`, `pinyin_numeric`), so nothing is duplicated and V1–V4 are untouched.
+
+| Table / column | Columns | Notes |
+|---|---|---|
+| `vocabulary_categories` | `code pk`, `position unique`, `title_uz` | 13 topics; seeded by V6 from `content/course.json` |
+| `vocabulary.category_code` | fk → `vocabulary_categories` | every word categorised (V6, generated from `content/vocabulary.json`) |
+| `vocabulary.pinyin_search` | generated column: pinyin lower-cased, tone marks and spaces removed, ü → v | indexed; "nihao", "ni hao", "nǐ hǎo" all match 你好 |
+| `user_vocabulary_progress` (**UserVocabularyProgress**) | pk(`user_id`,`vocabulary_id`), `state` (`LEARNING`,`REVIEW`,`RELEARNING`), `step`, `stability`, `difficulty`, `due_at`, `last_review_at`, `reps`, `lapses`, `introduced_at`, `introduced_local_date`, `flagged_difficult` | one FSRS card per user and word; CHECKs: step only outside Review, stability > 0, difficulty 1–10; index (`user_id`,`due_at`) |
+| `vocabulary_reviews` (**VocabularyReview**) | `id`, `user_id`, `vocabulary_id`, `session_id`, `client_review_id`, `rating` 1–4, `reviewed_at`, `local_date`, `state_before` (incl. `NEW`), `state_after`, `stability_before/after`, `difficulty_before/after`, `retrievability`, `elapsed_days`, `scheduled_seconds`, `due_before/after`, `duration_ms` | append-only log of every rating with the scheduler's inputs and outputs (enough to re-optimise FSRS parameters later); unique (`user_id`,`client_review_id`) makes retries idempotent |
+| `vocabulary_learning_sessions` (**VocabularyLearningSession**) | `id`, `user_id`, `mode` (`DAILY`,`DIFFICULT`,`EXTRA`), `local_date`, `timezone`, `started_at`, `ended_at`, `new_count`, `review_count`, `again/hard/good/easy_count`, `active_seconds` | active time clamped to wall-clock length |
+| `user_daily_activity` | pk(`user_id`,`local_date`), `timezone`, `reviews`, `new_words`, `exercise_answers`, `lessons_completed`, `active_seconds`, `first/last_activity_at` | streaks; written by reviews **and** lessons; V5 backfilled it from Phase 3 lesson history |
+
+`local_date` is the learner's **learning day** in their profile time zone (day starts 04:00 local),
+recorded at the time of the activity. Every user-owned row cascades on account deletion.
 
 ### 5. Speaking & listening attempts (Phase 5/7)
 
@@ -112,7 +122,8 @@ Lesson quizzes are implemented by `exercises` / `exercise_attempts` above (Phase
 | `V2__identity.sql` | users, refresh tokens, profiles, settings, daily goals | 2 ✅ |
 | `V3__lesson_engine.sql` | sources, vocabulary, sentences, lessons, sections, exercises, attempts, progress | 3 ✅ |
 | `V4__seed_beginner_course.sql` | generated, verified beginner course (12 lessons) | 3 ✅ |
-| `V5__srs.sql` | flashcards, scheduling, review history | 4 |
+| `V5__vocabulary_srs.sql` | categories, pinyin search, FSRS progress, reviews, sessions, daily activity (+ backfill) | 4 ✅ |
+| `V6__seed_vocabulary_categories.sql` | generated: category of every existing word | 4 ✅ |
 | … | speech attempts, AI, analytics | 5–9 |
 
 Seed migrations are immutable once released; corrections ship as new migrations

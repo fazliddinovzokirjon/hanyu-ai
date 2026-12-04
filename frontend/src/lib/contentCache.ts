@@ -68,3 +68,9 @@ export async function downloadLessons(codes: string[], onProgress?: (done: numbe
   }
   return done;
 }
+
+/** Explicit download of arbitrary public content paths (e.g. the whole dictionary). */
+export async function downloadPaths(paths: string[]): Promise<number> {
+  for (const p of paths) await contentGet(p);
+  return paths.length;
+}

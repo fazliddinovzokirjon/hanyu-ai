@@ -42,9 +42,12 @@ export default defineConfig({
         cleanupOutdatedCaches: true,
         runtimeCaching: [
           {
-            // Course structure and lesson content (public, non-personal). Same cache the app writes to
+            // Course structure, lesson content and the dictionary (public, non-personal). Same cache the app writes to
             // in lib/contentCache.ts, so explicitly downloaded lessons are served offline.
-            urlPattern: ({ url }) => url.pathname.startsWith('/api/v1/courses') || url.pathname.startsWith('/api/v1/lessons/'),
+            urlPattern: ({ url }) =>
+              url.pathname.startsWith('/api/v1/courses') ||
+              url.pathname.startsWith('/api/v1/lessons/') ||
+              url.pathname.startsWith('/api/v1/vocabulary'),
             handler: 'NetworkFirst',
             options: {
               cacheName: 'hanyu-lessons-v1',

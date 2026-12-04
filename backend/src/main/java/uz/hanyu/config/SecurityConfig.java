@@ -48,6 +48,8 @@ public class SecurityConfig {
         "/api/v1/courses",
         "/api/v1/courses/**",
         "/api/v1/lessons/*",
+        "/api/v1/vocabulary",
+        "/api/v1/vocabulary/**",
         "/actuator/health",
         "/actuator/health/**",
         "/actuator/info"

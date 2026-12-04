@@ -53,6 +53,13 @@ node content/tools/build.mjs --check   # CI: verify, fail if the seed is stale
 node --test content/tools/*.test.mjs   # verifier unit tests
 ```
 
+### Spaced repetition
+
+Vocabulary reviews use **FSRS-6**, ported from py-fsrs 6.3.4 and checked against reference vectors
+(`backend/src/test/resources/fsrs/`; regenerate with `generate_reference.py`). Settings live under
+`hanyu.srs.*` (desired retention, learning steps, day start hour, fuzz). See
+[System architecture §3.3](docs/SYSTEM_ARCHITECTURE.md#33-vocabulary--spaced-repetition-phase-4).
+
 ### Tests
 
 ```bash
@@ -104,6 +111,12 @@ Secrets are only ever read from the environment; `.env` is git-ignored.
 | POST | `/api/v1/lesson-attempts/{id}/complete` | bearer | server-computed score, updates progress |
 | GET | `/api/v1/lesson-attempts/{id}`, `…/result` | bearer | attempt state / result |
 | GET | `/api/v1/progress/courses/{code}`, `/api/v1/progress/summary` | bearer | lesson states, next lesson, scores, weak topics, time, vocabulary retention |
+| GET | `/api/v1/vocabulary?q=&category=&hsk=`, `/api/v1/vocabulary/all`, `/categories`, `/{id}` | public | dictionary search (characters, pinyin with/without tones, Uzbek, English) |
+| GET | `/api/v1/srs/queue?mode=DAILY\|DIFFICULT`, `/api/v1/srs/cards?ids=` | bearer | today's cards (due + new up to the daily goal) with interval previews |
+| POST | `/api/v1/srs/reviews` | bearer | rate a card (AGAIN/HARD/GOOD/EASY); FSRS-6 schedules it; idempotent by `clientReviewId` |
+| POST | `/api/v1/srs/sessions`, `/api/v1/srs/sessions/{id}/finish` | bearer | review sessions |
+| PUT | `/api/v1/srs/words/{id}/difficult` | bearer | mark/unmark a word as difficult |
+| GET | `/api/v1/srs/progress`, `/api/v1/srs/stats`, `/api/v1/srs/streak` | bearer | per-word state, true retention, forecast, history, streak |
 
 Errors use RFC 7807 with a stable `code` (e.g. `NOT_FOUND`, `INVALID_CREDENTIALS`,
 `EMAIL_TAKEN`, `RATE_LIMITED`) and `requestId`; the frontend maps codes to Uzbek messages.
