@@ -1,7 +1,9 @@
 # HanYu AI course content
 
-The beginner course is authored here as JSON and compiled into the Flyway seed migration
-`backend/src/main/resources/db/migration/V4__seed_beginner_course.sql` by `tools/build.mjs`.
+The beginner course is authored here as JSON and compiled into the Flyway seed migrations
+`V4__seed_beginner_course.sql` (course, words, sentences, exercises) and
+`V6__seed_vocabulary_categories.sql` (word categories) by `tools/build.mjs`. Released seeds are immutable:
+`--check` fails if regenerating would change them, so later content changes go into new migrations.
 
 ```
 content/

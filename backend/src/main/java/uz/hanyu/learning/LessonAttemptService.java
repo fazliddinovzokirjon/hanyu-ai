@@ -29,6 +29,7 @@ import uz.hanyu.learning.LearningDtos.AnsweredExercise;
 import uz.hanyu.learning.LearningDtos.AttemptResult;
 import uz.hanyu.learning.LearningDtos.AttemptState;
 import uz.hanyu.learning.LearningDtos.ExerciseOutcome;
+import uz.hanyu.vocab.ActivityService;
 
 /**
  * Lesson attempts: start or resume, save position, answer exercises (every answer is stored),
@@ -47,9 +48,11 @@ public class LessonAttemptService {
     private final ProgressService progress;
     private final ExerciseGrader grader;
     private final ObjectMapper json;
+    private final ActivityService activity;
 
     public LessonAttemptService(JdbcClient jdbc, CourseQueryService content, ProgressService progress,
-                                ExerciseGrader grader, ObjectMapper json) {
+                                ExerciseGrader grader, ObjectMapper json, ActivityService activity) {
+        this.activity = activity;
         this.jdbc = jdbc;
         this.content = content;
         this.progress = progress;
@@ -168,6 +171,7 @@ public class LessonAttemptService {
         }
         jdbc.sql("UPDATE lesson_attempts SET updated_at = now() WHERE id = :id").param("id", a.id()).update();
         touchProgress(userId, a.lessonId());
+        activity.record(userId, ActivityService.Kind.EXERCISE_ANSWER, 0);
         return new AnswerResult(ex.id(), grade.correct(), grade.skipped(), ex.solution(), ex.explanationUz());
     }
 
@@ -225,6 +229,7 @@ public class LessonAttemptService {
                     last_activity_at = now()""")
             .param("u", userId).param("l", a.lessonId()).param("passed", passed).param("p", percent)
             .param("sec", creditedSeconds).update();
+        activity.record(userId, ActivityService.Kind.LESSON_COMPLETED, creditedSeconds);
         log.info("Lesson attempt {} completed: user={} lesson={} score={}/{} passed={}", a.id(), userId,
             lesson.code(), score, max, passed);
         return result(userId, a.id(), passed && !alreadyCompleted);

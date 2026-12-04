@@ -21,3 +21,5 @@ hanyu:
     refresh-per-ip: { capacity: 10000, period: 1m }
     api-per-user: { capacity: 10000, period: 1m }
     api-per-ip: { capacity: 10000, period: 1m }
+  srs:
+    fuzz: false

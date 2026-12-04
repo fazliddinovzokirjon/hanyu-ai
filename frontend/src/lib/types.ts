@@ -369,3 +369,139 @@ export interface ProgressSummary {
   }[];
 }
 
+// --- Phase 4: vocabulary + spaced repetition (mirrors uz.hanyu.vocab.VocabDtos) -------------------
+
+export type SrsRating = 'AGAIN' | 'HARD' | 'GOOD' | 'EASY';
+export type CardKind = 'NEW' | 'LEARNING' | 'REVIEW' | 'RELEARNING';
+
+export interface VocabCategory {
+  code: string;
+  position: number;
+  titleUz: string;
+  wordCount: number;
+}
+
+export interface DictionaryWord {
+  id: string;
+  hanzi: string;
+  pinyin: string;
+  tones: number[];
+  partOfSpeech: string;
+  meaningUz: string;
+  meaningEn?: string;
+  usageNoteUz?: string;
+  hsk2Level?: number;
+  hsk3Level?: number;
+  category: string;
+  reviewStatus: ReviewStatus;
+  uzReviewStatus: UzReviewStatus;
+  examples: Sentence[];
+  lessons: LessonRef[];
+}
+
+export interface WordProgress {
+  vocabularyId: string;
+  state: Exclude<CardKind, 'NEW'>;
+  dueAt: string;
+  lastReviewAt: string;
+  reps: number;
+  lapses: number;
+  stability: number;
+  difficulty: number;
+  retrievability: number;
+  flaggedDifficult: boolean;
+  difficult: boolean;
+  introducedOn: string;
+}
+
+export interface QueueCard {
+  vocabularyId: string;
+  kind: CardKind;
+  dueAt?: string;
+  word: DictionaryWord;
+  previews: Record<SrsRating, number>;
+  flaggedDifficult: boolean;
+}
+
+export interface SrsQueue {
+  mode: 'DAILY' | 'DIFFICULT' | 'EXTRA';
+  localDate: string;
+  timezone: string;
+  dayEndsAt: string;
+  counts: { learning: number; review: number; newCards: number; newIntroducedToday: number; newPerDay: number };
+  cards: QueueCard[];
+  nextDueAt?: string;
+}
+
+export interface SrsSession {
+  id: string;
+  mode: string;
+  localDate: string;
+  startedAt: string;
+  endedAt?: string;
+  newCount: number;
+  reviewCount: number;
+  againCount: number;
+  hardCount: number;
+  goodCount: number;
+  easyCount: number;
+  activeSeconds: number;
+}
+
+export interface ReviewResult {
+  reviewId: string;
+  vocabularyId: string;
+  rating: SrsRating;
+  stateBefore: CardKind;
+  state: Exclude<CardKind, 'NEW'>;
+  dueAt: string;
+  intervalSeconds: number;
+  stability: number;
+  difficulty: number;
+  retrievability?: number;
+  reps: number;
+  lapses: number;
+  wasNew: boolean;
+  replayed: boolean;
+}
+
+export interface DayActivity {
+  date: string;
+  active: boolean;
+  reviews: number;
+  newWords: number;
+}
+
+export interface Streak {
+  current: number;
+  longest: number;
+  activeToday: boolean;
+  lastSevenDays: DayActivity[];
+}
+
+export interface VocabStats {
+  localDate: string;
+  timezone: string;
+  totalWords: number;
+  notStarted: number;
+  learning: number;
+  review: number;
+  mature: number;
+  difficult: number;
+  reviewsToday: number;
+  newToday: number;
+  newPerDay: number;
+  dueNow: number;
+  dueToday: number;
+  dueTomorrow: number;
+  trueRetention7d: { percent?: number; passed: number; total: number };
+  trueRetention30d: { percent?: number; passed: number; total: number };
+  predictedRetentionPercent?: number;
+  totalReviews: number;
+  ratingCounts: Record<SrsRating, number>;
+  averageSecondsPerReview?: number;
+  reviewSeconds: number;
+  forecast: { date: string; due: number }[];
+  history: DayActivity[];
+  streak: Streak;
+}

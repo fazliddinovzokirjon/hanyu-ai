@@ -8,12 +8,16 @@ import type { Health, ProgressSummary } from '../../lib/types';
 import { useAsync } from '../../lib/useAsync';
 import { useCurrentUser } from '../auth/AuthContext';
 import { learnApi } from '../learn/learnApi';
+import { StreakCard } from '../vocab/StreakCard';
+import { vocabApi } from '../vocab/vocabApi';
 
 export function HomePage() {
   const { state: health } = useAsync<Health>((signal) => apiGet<Health>('/api/v1/system/health', { signal }));
   const backendUp = health.status === 'success' && health.data.status === 'UP';
   const { state: summaryState } = useAsync<ProgressSummary>((signal) => learnApi.summary(signal));
   const summary = summaryState.status === 'success' ? summaryState.data : null;
+  const { state: vocabState } = useAsync((signal) => vocabApi.stats(signal));
+  const vocab = vocabState.status === 'success' ? vocabState.data : null;
   const started = summary != null && (summary.completedAttempts > 0 || summary.totalAnswers > 0);
   const { profile, settings, dailyGoal } = useCurrentUser();
   const routine = [
@@ -55,6 +59,21 @@ export function HomePage() {
         </span>
         <Icon name="chevron" className="h-6 w-6 shrink-0" />
       </Link>
+
+      {vocab && (
+        <>
+          <StreakCard streak={vocab.streak} compact />
+          <Link to="/practice" className="flex items-center justify-between gap-3 rounded-xl2 border border-border bg-surface px-5 py-4">
+            <span>
+              <span className="block font-semibold">{uz.vocab.title}</span>
+              <span className="block text-sm text-muted">
+                {uz.vocab.dueNow}: {vocab.dueNow} · {uz.vocab.newOfGoal(vocab.newToday, vocab.newPerDay)}
+              </span>
+            </span>
+            <Icon name="chevron" className="h-5 w-5 shrink-0" />
+          </Link>
+        </>
+      )}
 
       <Card>
         <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">{uz.home.firstWords}</h2>

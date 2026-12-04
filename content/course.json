@@ -40,5 +40,59 @@
     "10-time.json",
     "11-questions.json",
     "12-sentence-structure.json"
+  ],
+  "vocabularyCategories": [
+    {
+      "code": "GREETINGS",
+      "titleUz": "Salomlashish va odob"
+    },
+    {
+      "code": "PEOPLE",
+      "titleUz": "Odamlar va oila"
+    },
+    {
+      "code": "PRONOUNS",
+      "titleUz": "Olmoshlar"
+    },
+    {
+      "code": "QUESTIONS",
+      "titleUz": "Soʻroq soʻzlari"
+    },
+    {
+      "code": "NUMBERS",
+      "titleUz": "Sonlar va hisob"
+    },
+    {
+      "code": "TIME",
+      "titleUz": "Vaqt va sana"
+    },
+    {
+      "code": "FOOD",
+      "titleUz": "Ovqat va ichimliklar"
+    },
+    {
+      "code": "PLACES",
+      "titleUz": "Joylar va mamlakatlar"
+    },
+    {
+      "code": "VERBS",
+      "titleUz": "Feʼllar"
+    },
+    {
+      "code": "DESCRIBING",
+      "titleUz": "Sifatlar"
+    },
+    {
+      "code": "FUNCTION",
+      "titleUz": "Yordamchi soʻzlar"
+    },
+    {
+      "code": "LANGUAGE",
+      "titleUz": "Til va yozuv"
+    },
+    {
+      "code": "NATURE",
+      "titleUz": "Tabiat va hayvonlar"
+    }
   ]
 }

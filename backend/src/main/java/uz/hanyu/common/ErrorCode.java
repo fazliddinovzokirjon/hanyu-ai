@@ -28,5 +28,8 @@ public enum ErrorCode {
     ALREADY_ANSWERED,
     INVALID_ANSWER,
     ASSESSMENT_INCOMPLETE,
-    ATTEMPT_NOT_COMPLETED
+    ATTEMPT_NOT_COMPLETED,
+    // Phase 4 — vocabulary and spaced repetition
+    SESSION_CLOSED,
+    WORD_NOT_STARTED
 }
